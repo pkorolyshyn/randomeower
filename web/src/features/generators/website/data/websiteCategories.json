@@ -1,0 +1,662 @@
+[
+    {
+        "label": "All",
+        "value": "All"
+    },
+    {
+        "label": "Accommodation and Hotels",
+        "value": "Accommodation and Hotels"
+    },
+    {
+        "label": "Accounting and Auditing",
+        "value": "Accounting and Auditing"
+    },
+    {
+        "label": "Advertising Networks",
+        "value": "Advertising Networks"
+    },
+    {
+        "label": "Agriculture",
+        "value": "Agriculture"
+    },
+    {
+        "label": "Air Travel",
+        "value": "Air Travel"
+    },
+    {
+        "label": "American Football",
+        "value": "American Football"
+    },
+    {
+        "label": "Ancestry and Genealogy",
+        "value": "Ancestry and Genealogy"
+    },
+    {
+        "label": "Animals",
+        "value": "Animals"
+    },
+    {
+        "label": "Animation and Comics",
+        "value": "Animation and Comics"
+    },
+    {
+        "label": "Antiques and Collectibles",
+        "value": "Antiques and Collectibles"
+    },
+    {
+        "label": "Architecture",
+        "value": "Architecture"
+    },
+    {
+        "label": "Arts and Entertainment",
+        "value": "Arts and Entertainment"
+    },
+    {
+        "label": "Astronomy",
+        "value": "Astronomy"
+    },
+    {
+        "label": "Auctions",
+        "value": "Auctions"
+    },
+    {
+        "label": "Automotive Industry",
+        "value": "Automotive Industry"
+    },
+    {
+        "label": "Aviation",
+        "value": "Aviation"
+    },
+    {
+        "label": "Banking Credit and Lending",
+        "value": "Banking Credit and Lending"
+    },
+    {
+        "label": "Baseball",
+        "value": "Baseball"
+    },
+    {
+        "label": "Basketball",
+        "value": "Basketball"
+    },
+    {
+        "label": "Beauty and Cosmetics",
+        "value": "Beauty and Cosmetics"
+    },
+    {
+        "label": "Beverages",
+        "value": "Beverages"
+    },
+    {
+        "label": "Biology",
+        "value": "Biology"
+    },
+    {
+        "label": "Biotechnology and Pharmaceuticals",
+        "value": "Biotechnology and Pharmaceuticals"
+    },
+    {
+        "label": "Birds",
+        "value": "Birds"
+    },
+    {
+        "label": "Board and Card Games",
+        "value": "Board and Card Games"
+    },
+    {
+        "label": "Boats",
+        "value": "Boats"
+    },
+    {
+        "label": "Books and Literature",
+        "value": "Books and Literature"
+    },
+    {
+        "label": "Boxing",
+        "value": "Boxing"
+    },
+    {
+        "label": "Business Services",
+        "value": "Business Services"
+    },
+    {
+        "label": "Business Training",
+        "value": "Business Training"
+    },
+    {
+        "label": "Camping Scouting and Outdoors",
+        "value": "Camping Scouting and Outdoors"
+    },
+    {
+        "label": "Car Rentals",
+        "value": "Car Rentals"
+    },
+    {
+        "label": "Chemical Industry",
+        "value": "Chemical Industry"
+    },
+    {
+        "label": "Chemistry",
+        "value": "Chemistry"
+    },
+    {
+        "label": "Childcare",
+        "value": "Childcare"
+    },
+    {
+        "label": "Childrens Health",
+        "value": "Childrens Health"
+    },
+    {
+        "label": "Classifieds",
+        "value": "Classifieds"
+    },
+    {
+        "label": "Climbing",
+        "value": "Climbing"
+    },
+    {
+        "label": "Computer Hardware",
+        "value": "Computer Hardware"
+    },
+    {
+        "label": "Computer Security",
+        "value": "Computer Security"
+    },
+    {
+        "label": "Computers Electronics and Technology",
+        "value": "Computers Electronics and Technology"
+    },
+    {
+        "label": "Construction and Maintenance",
+        "value": "Construction and Maintenance"
+    },
+    {
+        "label": "Consumer Electronics",
+        "value": "Consumer Electronics"
+    },
+    {
+        "label": "Cooking and Recipes",
+        "value": "Cooking and Recipes"
+    },
+    {
+        "label": "Coupons and Rebates",
+        "value": "Coupons and Rebates"
+    },
+    {
+        "label": "Crafts",
+        "value": "Crafts"
+    },
+    {
+        "label": "Cycling and Biking",
+        "value": "Cycling and Biking"
+    },
+    {
+        "label": "Dating and Relationships",
+        "value": "Dating and Relationships"
+    },
+    {
+        "label": "Dentist and Dental Services",
+        "value": "Dentist and Dental Services"
+    },
+    {
+        "label": "Developmental and Physical Disabilities",
+        "value": "Developmental and Physical Disabilities"
+    },
+    {
+        "label": "Dictionaries and Encyclopedias",
+        "value": "Dictionaries and Encyclopedias"
+    },
+    {
+        "label": "Digital Marketing",
+        "value": "Digital Marketing"
+    },
+    {
+        "label": "Earth Sciences",
+        "value": "Earth Sciences"
+    },
+    {
+        "label": "eCommerce and Shopping",
+        "value": "eCommerce and Shopping"
+    },
+    {
+        "label": "Education",
+        "value": "Education"
+    },
+    {
+        "label": "Email",
+        "value": "Email"
+    },
+    {
+        "label": "Energy Industry",
+        "value": "Energy Industry"
+    },
+    {
+        "label": "Environmental Science",
+        "value": "Environmental Science"
+    },
+    {
+        "label": "Extreme Sports",
+        "value": "Extreme Sports"
+    },
+    {
+        "label": "Faith and Beliefs",
+        "value": "Faith and Beliefs"
+    },
+    {
+        "label": "Fantasy Sports",
+        "value": "Fantasy Sports"
+    },
+    {
+        "label": "Fashion and Apparel",
+        "value": "Fashion and Apparel"
+    },
+    {
+        "label": "File Sharing and Hosting",
+        "value": "File Sharing and Hosting"
+    },
+    {
+        "label": "Finance",
+        "value": "Finance"
+    },
+    {
+        "label": "Financial Planning and Management",
+        "value": "Financial Planning and Management"
+    },
+    {
+        "label": "Fish and Aquaria",
+        "value": "Fish and Aquaria"
+    },
+    {
+        "label": "Fishing",
+        "value": "Fishing"
+    },
+    {
+        "label": "Food and Drink",
+        "value": "Food and Drink"
+    },
+    {
+        "label": "Games",
+        "value": "Games"
+    },
+    {
+        "label": "Gardening",
+        "value": "Gardening"
+    },
+    {
+        "label": "Geriatric and Aging Care",
+        "value": "Geriatric and Aging Care"
+    },
+    {
+        "label": "Gifts and Flowers",
+        "value": "Gifts and Flowers"
+    },
+    {
+        "label": "Golf",
+        "value": "Golf"
+    },
+    {
+        "label": "Grants Scholarships and Financial Aid",
+        "value": "Grants Scholarships and Financial Aid"
+    },
+    {
+        "label": "Graphics Multimedia and Web Design",
+        "value": "Graphics Multimedia and Web Design"
+    },
+    {
+        "label": "Groceries",
+        "value": "Groceries"
+    },
+    {
+        "label": "Ground Transportation",
+        "value": "Ground Transportation"
+    },
+    {
+        "label": "Health",
+        "value": "Health"
+    },
+    {
+        "label": "Health Conditions and Concerns",
+        "value": "Health Conditions and Concerns"
+    },
+    {
+        "label": "History",
+        "value": "History"
+    },
+    {
+        "label": "Hobbies and Leisure",
+        "value": "Hobbies and Leisure"
+    },
+    {
+        "label": "Holidays and Seasonal Events",
+        "value": "Holidays and Seasonal Events"
+    },
+    {
+        "label": "Home Improvement and Maintenance",
+        "value": "Home Improvement and Maintenance"
+    },
+    {
+        "label": "Home and Garden",
+        "value": "Home and Garden"
+    },
+    {
+        "label": "Horses",
+        "value": "Horses"
+    },
+    {
+        "label": "Human Resources",
+        "value": "Human Resources"
+    },
+    {
+        "label": "Humor",
+        "value": "Humor"
+    },
+    {
+        "label": "Hunting and Shooting",
+        "value": "Hunting and Shooting"
+    },
+    {
+        "label": "Insurance",
+        "value": "Insurance"
+    },
+    {
+        "label": "Interior Design",
+        "value": "Interior Design"
+    },
+    {
+        "label": "Investing",
+        "value": "Investing"
+    },
+    {
+        "label": "Jewelry and Luxury Products",
+        "value": "Jewelry and Luxury Products"
+    },
+    {
+        "label": "Jobs and Career",
+        "value": "Jobs and Career"
+    },
+    {
+        "label": "Jobs and Employment",
+        "value": "Jobs and Employment"
+    },
+    {
+        "label": "LGBTQ",
+        "value": "LGBTQ"
+    },
+    {
+        "label": "Libraries and Museums",
+        "value": "Libraries and Museums"
+    },
+    {
+        "label": "Lifestyle",
+        "value": "Lifestyle"
+    },
+    {
+        "label": "Literature",
+        "value": "Literature"
+    },
+    {
+        "label": "Makes and Models",
+        "value": "Makes and Models"
+    },
+    {
+        "label": "Maps",
+        "value": "Maps"
+    },
+    {
+        "label": "Marketing and Advertising",
+        "value": "Marketing and Advertising"
+    },
+    {
+        "label": "Marketplace",
+        "value": "Marketplace"
+    },
+    {
+        "label": "Martial Arts",
+        "value": "Martial Arts"
+    },
+    {
+        "label": "Math",
+        "value": "Math"
+    },
+    {
+        "label": "Medicine",
+        "value": "Medicine"
+    },
+    {
+        "label": "Mens Health",
+        "value": "Mens Health"
+    },
+    {
+        "label": "Mental Health",
+        "value": "Mental Health"
+    },
+    {
+        "label": "Metals and Mining",
+        "value": "Metals and Mining"
+    },
+    {
+        "label": "Models",
+        "value": "Models"
+    },
+    {
+        "label": "Motorcycles",
+        "value": "Motorcycles"
+    },
+    {
+        "label": "Motorsports",
+        "value": "Motorsports"
+    },
+    {
+        "label": "Movies",
+        "value": "Movies"
+    },
+    {
+        "label": "Moving and Relocation",
+        "value": "Moving and Relocation"
+    },
+    {
+        "label": "Music",
+        "value": "Music"
+    },
+    {
+        "label": "News and Media",
+        "value": "News and Media"
+    },
+    {
+        "label": "Nutrition Diets and Fitness",
+        "value": "Nutrition Diets and Fitness"
+    },
+    {
+        "label": "Performing Arts",
+        "value": "Performing Arts"
+    },
+    {
+        "label": "Pet Food and Supplies",
+        "value": "Pet Food and Supplies"
+    },
+    {
+        "label": "Pets",
+        "value": "Pets"
+    },
+    {
+        "label": "Pets and Animals",
+        "value": "Pets and Animals"
+    },
+    {
+        "label": "Pharmacy",
+        "value": "Pharmacy"
+    },
+    {
+        "label": "Philanthropy",
+        "value": "Philanthropy"
+    },
+    {
+        "label": "Philosophy",
+        "value": "Philosophy"
+    },
+    {
+        "label": "Photography",
+        "value": "Photography"
+    },
+    {
+        "label": "Physics",
+        "value": "Physics"
+    },
+    {
+        "label": "Price Comparison",
+        "value": "Price Comparison"
+    },
+    {
+        "label": "Printing and Self Publishing",
+        "value": "Printing and Self Publishing"
+    },
+    {
+        "label": "Programming and Developer Software",
+        "value": "Programming and Developer Software"
+    },
+    {
+        "label": "Public Health and Safety",
+        "value": "Public Health and Safety"
+    },
+    {
+        "label": "Public Records and Directories",
+        "value": "Public Records and Directories"
+    },
+    {
+        "label": "Puzzles and Brainteasers",
+        "value": "Puzzles and Brainteasers"
+    },
+    {
+        "label": "Real Estate",
+        "value": "Real Estate"
+    },
+    {
+        "label": "Restaurants and Delivery",
+        "value": "Restaurants and Delivery"
+    },
+    {
+        "label": "Roleplaying Games",
+        "value": "Roleplaying Games"
+    },
+    {
+        "label": "Rugby",
+        "value": "Rugby"
+    },
+    {
+        "label": "Running",
+        "value": "Running"
+    },
+    {
+        "label": "Science and Education",
+        "value": "Science and Education"
+    },
+    {
+        "label": "Search Engines",
+        "value": "Search Engines"
+    },
+    {
+        "label": "Shipping and Logistics",
+        "value": "Shipping and Logistics"
+    },
+    {
+        "label": "Soccer",
+        "value": "Soccer"
+    },
+    {
+        "label": "Social Media Networks",
+        "value": "Social Media Networks"
+    },
+    {
+        "label": "Social Sciences",
+        "value": "Social Sciences"
+    },
+    {
+        "label": "Sports",
+        "value": "Sports"
+    },
+    {
+        "label": "Streaming and Online TV",
+        "value": "Streaming and Online TV"
+    },
+    {
+        "label": "Telecommunications",
+        "value": "Telecommunications"
+    },
+    {
+        "label": "Tennis",
+        "value": "Tennis"
+    },
+    {
+        "label": "Textiles",
+        "value": "Textiles"
+    },
+    {
+        "label": "Tickets",
+        "value": "Tickets"
+    },
+    {
+        "label": "Tourist Attractions",
+        "value": "Tourist Attractions"
+    },
+    {
+        "label": "Transportation and Excursions",
+        "value": "Transportation and Excursions"
+    },
+    {
+        "label": "Travel and Tourism",
+        "value": "Travel and Tourism"
+    },
+    {
+        "label": "Universities and Colleges",
+        "value": "Universities and Colleges"
+    },
+    {
+        "label": "Vegetarian and Vegan",
+        "value": "Vegetarian and Vegan"
+    },
+    {
+        "label": "Vehicles",
+        "value": "Vehicles"
+    },
+    {
+        "label": "Video Games Consoles and Accessories",
+        "value": "Video Games Consoles and Accessories"
+    },
+    {
+        "label": "Visual Arts and Design",
+        "value": "Visual Arts and Design"
+    },
+    {
+        "label": "Volleyball",
+        "value": "Volleyball"
+    },
+    {
+        "label": "Waste Water and Environmental",
+        "value": "Waste Water and Environmental"
+    },
+    {
+        "label": "Water Sports",
+        "value": "Water Sports"
+    },
+    {
+        "label": "Weather",
+        "value": "Weather"
+    },
+    {
+        "label": "Web Hosting and Domain Names",
+        "value": "Web Hosting and Domain Names"
+    },
+    {
+        "label": "Weddings",
+        "value": "Weddings"
+    },
+    {
+        "label": "Winter Sports",
+        "value": "Winter Sports"
+    },
+    {
+        "label": "Womens Health",
+        "value": "Womens Health"
+    }
+]

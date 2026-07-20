@@ -1,0 +1,80 @@
+name: Quality checks
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: quality-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    name: Web — lint, format, test, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint -w web
+
+      - name: Check formatting
+        run: npm run format:check -w web
+
+      - name: Test
+        id: web-tests
+        run: npm run test:coverage -w web
+
+      - name: Upload web coverage report
+        if: ${{ !cancelled() && steps.web-tests.outcome != 'skipped' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: web-coverage
+          path: web/coverage/
+          retention-days: 14
+
+      - name: Build
+        run: npm run build -w web
+
+  api:
+    name: API — lint, test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint -w api
+
+      - name: Test
+        id: api-tests
+        run: npm run test:coverage -w api
+
+      - name: Upload API coverage report
+        if: ${{ !cancelled() && steps.api-tests.outcome != 'skipped' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: api-coverage
+          path: api/coverage/
+          retention-days: 14

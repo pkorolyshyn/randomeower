@@ -1,0 +1,5225 @@
+[
+    {
+      "name": "Grenada",
+      "unMember": true,
+      "capital": "St. George's",
+      "region": "Americas",
+      "area": 344,
+      "flag": "🇬🇩",
+      "maps": "https://goo.gl/maps/rqWyfUAt4xhvk1Zy9",
+      "population": 117362,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "XCD": {
+          "name": "Eastern Caribbean dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Grenada",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d259921.9787428233!2d-61.59029995!3d12.25980255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c381789f4877bd1%3A0x36d8c7015a1f4f8e!2sGrenada!5e1!3m2!1sen!2sus!4v1722553856933!5m2!1sen!2sus"
+    },
+    {
+      "name": "Switzerland",
+      "unMember": true,
+      "capital": "Bern",
+      "region": "Europe",
+      "area": 41284,
+      "flag": "🇨🇭",
+      "maps": "https://goo.gl/maps/uVuZcXaxSx5jLyEC9",
+      "population": 9007798,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "fra": "French",
+        "gsw": "Swiss German",
+        "ita": "Italian",
+        "roh": "Romansh"
+      },
+      "currencies": {
+        "CHF": {
+          "name": "Swiss franc",
+          "symbol": "Fr."
+        }
+      },
+      "fullName": "Swiss Confederation",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d728146.4259697772!2d8.224118950000001!3d46.8131873!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478c64ef6f596d61%3A0x5c56b5110fcb7b15!2sSwitzerland!5e1!3m2!1sen!2sus!4v1722553864219!5m2!1sen!2sus"
+    },
+    {
+      "name": "Sierra Leone",
+      "unMember": true,
+      "capital": "Freetown",
+      "region": "Africa",
+      "area": 71740,
+      "flag": "🇸🇱",
+      "maps": "https://goo.gl/maps/jhacar85oq9QaeKB7",
+      "population": 8996744,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "SLL": {
+          "name": "Sierra Leonean leone",
+          "symbol": "Le"
+        }
+      },
+      "fullName": "Republic of Sierra Leone",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1052477.297321249!2d-11.8374914!3d8.42228685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xf0106183aabf343%3A0x5369e9cdc72cf719!2sSierra%20Leone!5e1!3m2!1sen!2sus!4v1722553872093!5m2!1sen!2sus"
+    },
+    {
+      "name": "Hungary",
+      "unMember": true,
+      "capital": "Budapest",
+      "region": "Europe",
+      "area": 93028,
+      "flag": "🇭🇺",
+      "maps": "https://goo.gl/maps/9gfPupm5bffixiFJ6",
+      "population": 9585818,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "hun": "Hungarian"
+      },
+      "currencies": {
+        "HUF": {
+          "name": "Hungarian forint",
+          "symbol": "Ft"
+        }
+      },
+      "fullName": "Hungary",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1446843.4407800636!2d19.5051632!3d47.1611554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4741837bdf37e4c3%3A0xc4290c1e1010!2sHungary!5e1!3m2!1sen!2sus!4v1722553879321!5m2!1sen!2sus"
+    },
+    {
+      "name": "Taiwan",
+      "unMember": false,
+      "capital": "Taipei",
+      "region": "Asia",
+      "area": 36193,
+      "flag": "🇹🇼",
+      "maps": "https://goo.gl/maps/HgMKFQjNadF3Wa6B6",
+      "population": 23011292,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "zho": "Chinese"
+      },
+      "currencies": {
+        "TWD": {
+          "name": "New Taiwan dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of China (Taiwan)",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1951625.947698182!2d119.49964994999999!3d23.485750050000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346ef3065c07572f%3A0xe711f004bf9c5469!2sTaiwan!5e1!3m2!1sen!2sus!4v1722553886949!5m2!1sen!2sus"
+    },
+    {
+      "name": "Barbados",
+      "unMember": true,
+      "capital": "Bridgetown",
+      "region": "Americas",
+      "area": 430,
+      "flag": "🇧🇧",
+      "maps": "https://goo.gl/maps/2m36v8STvbGAWd9c7",
+      "population": 282724,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "BBD": {
+          "name": "Barbadian dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Barbados",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d129486.36223801797!2d-59.5352554!3d13.18817665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c43f1fbae321aa3%3A0xeec51b38cf4362b!2sBarbados!5e1!3m2!1sen!2sus!4v1722553894721!5m2!1sen!2sus"
+    },
+    {
+      "name": "Ivory Coast",
+      "unMember": true,
+      "capital": "Yamoussoukro",
+      "region": "Africa",
+      "area": 322463,
+      "flag": "🇨🇮",
+      "maps": "https://goo.gl/maps/wKsmN7f5qAeNtGjP6",
+      "population": 33494346,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XOF": {
+          "name": "West African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Côte d'Ivoire",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2109860.5962128704!2d-5.547544949999999!3d7.46650745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xf961387b049a067%3A0x1f91e627cb9ee40!2sC%C3%B4te%20d&#39;Ivoire!5e1!3m2!1sen!2sus!4v1722553902646!5m2!1sen!2sus"
+    },
+    {
+      "name": "Tunisia",
+      "unMember": true,
+      "capital": "Tunis",
+      "region": "Africa",
+      "area": 163610,
+      "flag": "🇹🇳",
+      "maps": "https://goo.gl/maps/KgUmpZdUuNRaougs8",
+      "population": 12415138,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "TND": {
+          "name": "Tunisian dinar",
+          "symbol": "د.ت"
+        }
+      },
+      "fullName": "Tunisian Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3528810.166122146!2d9.560763999999999!3d33.98586695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x125595448316a4e1%3A0x3a84333aaa019bef!2sTunisia!5e1!3m2!1sen!2sus!4v1722553911066!5m2!1sen!2sus"
+    },
+    {
+      "name": "Italy",
+      "unMember": true,
+      "capital": "Rome",
+      "region": "Europe",
+      "area": 301336,
+      "flag": "🇮🇹",
+      "maps": "https://goo.gl/maps/8M1K27TDj7StTRTq8",
+      "population": 58926166,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "ita": "Italian"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Italian Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3197683.0876679807!2d12.712159999999999!3d41.29085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d4fe82448dd203%3A0xe22cf55c24635e6f!2sItaly!5e1!3m2!1sen!2sus!4v1722553919647!5m2!1sen!2sus"
+    },
+    {
+      "name": "Benin",
+      "unMember": true,
+      "capital": "Porto-Novo",
+      "region": "Africa",
+      "area": 112622,
+      "flag": "🇧🇯",
+      "maps": "https://goo.gl/maps/uMw1BsHEXQYgVFFu6",
+      "population": 15170420,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XOF": {
+          "name": "West African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Benin",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2099889.1782469703!2d2.30937765!3d9.3073556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1023542b047a5695%3A0xecb277f8cb622ef5!2sBenin!5e1!3m2!1sen!2sus!4v1722553927611!5m2!1sen!2sus"
+    },
+    {
+      "name": "Indonesia",
+      "unMember": true,
+      "capital": "Jakarta",
+      "region": "Asia",
+      "area": 1904569,
+      "flag": "🇮🇩",
+      "maps": "https://goo.gl/maps/9gfPupm5bffixiFJ6",
+      "population": 287886782,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ind": "Indonesian"
+      },
+      "currencies": {
+        "IDR": {
+          "name": "Indonesian rupiah",
+          "symbol": "Rp"
+        }
+      },
+      "fullName": "Republic of Indonesia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1446843.4407800636!2d19.5051632!3d47.1611554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4741837bdf37e4c3%3A0xc4290c1e1010!2sHungary!5e1!3m2!1sen!2sus!4v1722553936604!5m2!1sen!2sus"
+    },
+    {
+      "name": "Cape Verde",
+      "unMember": true,
+      "capital": "Praia",
+      "region": "Africa",
+      "area": 4033,
+      "flag": "🇨🇻",
+      "maps": "https://goo.gl/maps/Kc9vy5ChjuiAgMfXA",
+      "population": 529630,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "por": "Portuguese"
+      },
+      "currencies": {
+        "CVE": {
+          "name": "Cape Verdean escudo",
+          "symbol": "Esc"
+        }
+      },
+      "fullName": "Republic of Cabo Verde",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1022617.426993107!2d-23.98864745!3d16.023124850000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9358f2159115131%3A0x6b1af236f918ea1f!2sCabo%20Verde!5e1!3m2!1sen!2sus!4v1722553943497!5m2!1sen!2sus"
+    },
+    {
+      "name": "Laos",
+      "unMember": true,
+      "capital": "Vientiane",
+      "region": "Asia",
+      "area": 236800,
+      "flag": "🇱🇦",
+      "maps": "https://goo.gl/maps/F3asVB7sRKgSnwbE7",
+      "population": 7974018,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "lao": "Lao"
+      },
+      "currencies": {
+        "LAK": {
+          "name": "Lao kip",
+          "symbol": "₭"
+        }
+      },
+      "fullName": "Lao People's Democratic Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4042679.23405511!2d103.85915394999999!3d18.209382350000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31149057b0824589%3A0xec592481f99cd81!2sLaos!5e1!3m2!1sen!2sus!4v1722553951905!5m2!1sen!2sus"
+    },
+    {
+      "name": "Uganda",
+      "unMember": true,
+      "capital": "Kampala",
+      "region": "Africa",
+      "area": 241550,
+      "flag": "🇺🇬",
+      "maps": "https://goo.gl/maps/Y7812hFiGa8LD9N68",
+      "population": 52761470,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "swa": "Swahili"
+      },
+      "currencies": {
+        "UGX": {
+          "name": "Ugandan shilling",
+          "symbol": "Sh"
+        }
+      },
+      "fullName": "Republic of Uganda",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2127296.470362906!2d32.30324095!3d1.3681551!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1771a69f6499f945%3A0x874155ce43014549!2sUganda!5e1!3m2!1sen!2sus!4v1722553959506!5m2!1sen!2sus"
+    },
+    {
+      "name": "Andorra",
+      "unMember": true,
+      "capital": "Andorra la Vella",
+      "region": "Europe",
+      "area": 468,
+      "flag": "🇦🇩",
+      "maps": "https://goo.gl/maps/JqAnacWE2qEznKgw7",
+      "population": 83753,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "cat": "Catalan"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Principality of Andorra",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97987.05623716407!2d1.6001123!3d42.5423028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a5f52e989ef095%3A0x7c93ed778ea7f92!2sAndorra!5e1!3m2!1sen!2sus!4v1722553967893!5m2!1sen!2sus"
+    },
+    {
+      "name": "Burundi",
+      "unMember": true,
+      "capital": "Gitega",
+      "region": "Africa",
+      "area": 27834,
+      "flag": "🇧🇮",
+      "maps": "https://goo.gl/maps/RXPWoRrB9tfrJpUG7",
+      "population": 14729157,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French",
+        "run": "Kirundi"
+      },
+      "currencies": {
+        "BIF": {
+          "name": "Burundian franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Burundi",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1062090.3276270449!2d29.925253999999995!3d-3.3895294499999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19c144d33654f15b%3A0xb1234d0e5631ec8d!2sBurundi!5e1!3m2!1sen!2sus!4v1722553976489!5m2!1sen!2sus"
+    },
+    {
+      "name": "South Africa",
+      "unMember": true,
+      "capital": "Pretoria",
+      "region": "Africa",
+      "area": 1221037,
+      "flag": "🇿🇦",
+      "maps": "https://goo.gl/maps/CLCZ1R8Uz1KpYhRv6",
+      "population": 65453084,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "afr": "Afrikaans",
+        "eng": "English",
+        "nbl": "Southern Ndebele",
+        "nso": "Northern Sotho",
+        "sot": "Southern Sotho",
+        "ssw": "Swazi",
+        "tsn": "Tswana",
+        "tso": "Tsonga",
+        "ven": "Venda",
+        "xho": "Xhosa",
+        "zul": "Zulu"
+      },
+      "currencies": {
+        "ZAR": {
+          "name": "South African rand",
+          "symbol": "R"
+        }
+      },
+      "fullName": "Republic of South Africa",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7003822.3007166935!2d27.25169515!3d-34.6283864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1c34a689d9ee1251%3A0xe85d630c1fa4e8a0!2sSouth%20Africa!5e1!3m2!1sen!2sus!4v1722553984274!5m2!1sen!2sus"
+    },
+    {
+      "name": "France",
+      "unMember": true,
+      "capital": "Paris",
+      "region": "Europe",
+      "area": 551695,
+      "flag": "🇫🇷",
+      "maps": "https://goo.gl/maps/g7QxxSFsWyTPKuzd7",
+      "population": 66746401,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "French Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2950411.6927223643!2d2.59110285!3d46.11068855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd54a02933785731%3A0x6bfd3f96c747d9f7!2sFrance!5e1!3m2!1sen!2sus!4v1722553991960!5m2!1sen!2sus"
+    },
+    {
+      "name": "Libya",
+      "unMember": true,
+      "capital": "Tripoli",
+      "region": "Africa",
+      "area": 1759540,
+      "flag": "🇱🇾",
+      "maps": "https://goo.gl/maps/eLgGnaQWcJEdYRMy5",
+      "population": 7539852,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "LYD": {
+          "name": "Libyan dinar",
+          "symbol": "ل.د"
+        }
+      },
+      "fullName": "State of Libya",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3813290.855507396!2d17.330033!3d26.360150000000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13a892d98ece010d%3A0xfa076041c7f9c22a!2sLibya!5e1!3m2!1sen!2sus!4v1722553999843!5m2!1sen!2sus"
+    },
+    {
+      "name": "Mexico",
+      "unMember": true,
+      "capital": "Mexico City",
+      "region": "Americas",
+      "area": 1964375,
+      "flag": "🇲🇽",
+      "maps": "https://goo.gl/maps/s5g7imNPMDEePxzbA",
+      "population": 132997658,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "MXN": {
+          "name": "Mexican peso",
+          "symbol": "$"
+        }
+      },
+      "fullName": "United Mexican States",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7802450.14903348!2d-102.62050004999999!3d23.554126900000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x84043a3b88685353%3A0xed64b4be6b099811!2sMexico!5e1!3m2!1sen!2sus!4v1722554008319!5m2!1sen!2sus"
+    },
+    {
+      "name": "Gabon",
+      "unMember": true,
+      "capital": "Libreville",
+      "region": "Africa",
+      "area": 267668,
+      "flag": "🇬🇦",
+      "maps": "https://goo.gl/maps/vyRSkqw1H1fnq4ry6",
+      "population": 2647400,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XAF": {
+          "name": "Central African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Gabonese Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2127626.5553361718!2d11.4739617!3d-0.9237455000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x107f3b8a5438f3ed%3A0x7b0cc30e36786b15!2sGabon!5e1!3m2!1sen!2sus!4v1722554016347!5m2!1sen!2sus"
+    },
+    {
+      "name": "North Macedonia",
+      "unMember": true,
+      "capital": "Skopje",
+      "region": "Europe",
+      "area": 25713,
+      "flag": "🇲🇰",
+      "maps": "https://goo.gl/maps/55Q8MEnF6ACdu3q79",
+      "population": 1804062,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "mkd": "Macedonian"
+      },
+      "currencies": {
+        "MKD": {
+          "name": "denar",
+          "symbol": "den"
+        }
+      },
+      "fullName": "Republic of North Macedonia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d801510.7499619775!2d22.236!3d41.12!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1354159f70bc4809%3A0xe0f25ad6c81fc5b1!2sNorth%20Macedonia!5e1!3m2!1sen!2sus!4v1722554023535!5m2!1sen!2sus"
+    },
+    {
+      "name": "China",
+      "unMember": true,
+      "capital": "Beijing",
+      "region": "Asia",
+      "area": 9706961,
+      "flag": "🇨🇳",
+      "maps": "https://goo.gl/maps/p9qC6vgiFRRXzvGi7",
+      "population": 1412914089,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "zho": "Chinese"
+      },
+      "currencies": {
+        "CNY": {
+          "name": "Chinese yuan",
+          "symbol": "¥"
+        }
+      },
+      "fullName": "People's Republic of China",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13810347.007437736!2d104.13743495!3d35.780286950000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31508e64e5c642c1%3A0x951daa7c349f366f!2sChina!5e1!3m2!1sen!2sus!4v1722554031552!5m2!1sen!2sus"
+    },
+    {
+      "name": "Yemen",
+      "unMember": true,
+      "capital": "Sana'a",
+      "region": "Asia",
+      "area": 527968,
+      "flag": "🇾🇪",
+      "maps": "https://goo.gl/maps/WCmE76HKcLideQQw7",
+      "population": 42961653,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "YER": {
+          "name": "Yemeni rial",
+          "symbol": "﷼"
+        }
+      },
+      "fullName": "Republic of Yemen",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4103029.0690535465!2d48.0895!3d15.398688799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1603dbac7c34bc5f%3A0x92f129377eae77ae!2sYemen!5e1!3m2!1sen!2sus!4v1722554040355!5m2!1sen!2sus"
+    },
+    {
+      "name": "Solomon Islands",
+      "unMember": true,
+      "capital": "Honiara",
+      "region": "Oceania",
+      "area": 28896,
+      "flag": "🇸🇧",
+      "maps": "https://goo.gl/maps/JbPkx86Ywjv8C1n8A",
+      "population": 858288,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "SBD": {
+          "name": "Solomon Islands dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Solomon Islands",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4205740.1852118075!2d162.66803314999999!3d-8.79720955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x68d351e0555009d1%3A0xb44cc0a017442980!2sSolomon%20Islands!5e1!3m2!1sen!2sus!4v1722554050110!5m2!1sen!2sus"
+    },
+    {
+      "name": "Uzbekistan",
+      "unMember": true,
+      "capital": "Tashkent",
+      "region": "Asia",
+      "area": 447400,
+      "flag": "🇺🇿",
+      "maps": "https://goo.gl/maps/AJpo6MjMx23qSWCz8",
+      "population": 37724223,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "rus": "Russian",
+        "uzb": "Uzbek"
+      },
+      "currencies": {
+        "UZS": {
+          "name": "Uzbekistani soʻm",
+          "symbol": "so'm"
+        }
+      },
+      "fullName": "Republic of Uzbekistan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3193252.2152987616!2d64.6085751!3d41.38116805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b20a5d676b1%3A0xca0a6dad7e841e20!2sUzbekistan!5e1!3m2!1sen!2sus!4v1722554057881!5m2!1sen!2sus"
+    },
+    {
+      "name": "Egypt",
+      "unMember": true,
+      "capital": "Cairo",
+      "region": "Africa",
+      "area": 1002450,
+      "flag": "🇪🇬",
+      "maps": "https://goo.gl/maps/uoDRhXbsqjG6L7VG7",
+      "population": 120101175,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "EGP": {
+          "name": "Egyptian pound",
+          "symbol": "£"
+        }
+      },
+      "fullName": "Arab Republic of Egypt",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3795112.447471561!2d30.8768375!3d26.906099949999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14368976c35c36e9%3A0x2c45a00925c4c444!2sEgypt!5e1!3m2!1sen!2sus!4v1722554066025!5m2!1sen!2sus"
+    },
+    {
+      "name": "Senegal",
+      "unMember": true,
+      "capital": "Dakar",
+      "region": "Africa",
+      "area": 196722,
+      "flag": "🇸🇳",
+      "maps": "https://goo.gl/maps/o5f1uD5nyihCL3HCA",
+      "population": 19366548,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XOF": {
+          "name": "West African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Senegal",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2060320.1690965653!2d-14.516884099999999!3d14.478928649999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec172f5b3c5bb71%3A0x5a46a55099615940!2sSenegal!5e1!3m2!1sen!2sus!4v1722554074145!5m2!1sen!2sus"
+    },
+    {
+      "name": "Sri Lanka",
+      "unMember": true,
+      "capital": "Sri Jayawardenepura Kotte",
+      "region": "Asia",
+      "area": 65610,
+      "flag": "🇱🇰",
+      "maps": "https://goo.gl/maps/VkPHoeFSfgzRQCDv8",
+      "population": 23348315,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "sin": "Sinhala",
+        "tam": "Tamil"
+      },
+      "currencies": {
+        "LKR": {
+          "name": "Sri Lankan rupee",
+          "symbol": "Rs  රු"
+        }
+      },
+      "fullName": "Democratic Socialist Republic of Sri Lanka",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2107923.585385943!2d80.70625!3d7.857684999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2593cf65a1e9d%3A0xe13da4b400e2d38c!2sSri%20Lanka!5e1!3m2!1sen!2sus!4v1722554081882!5m2!1sen!2sus"
+    },
+    {
+      "name": "Palestine",
+      "unMember": false,
+      "capital": "Ramallah",
+      "region": "Asia",
+      "area": 6220,
+      "flag": "🇵🇸",
+      "maps": "https://goo.gl/maps/QvTbkRdmdWEoYAmt5",
+      "population": 5692790,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "EGP": {
+          "name": "Egyptian pound",
+          "symbol": "E£"
+        },
+        "ILS": {
+          "name": "Israeli new shekel",
+          "symbol": "₪"
+        },
+        "JOD": {
+          "name": "Jordanian dinar",
+          "symbol": "JD"
+        }
+      },
+      "fullName": "State of Palestine",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d451701.2663361383!2d34.892076!3d31.8859556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151cf2d28866bdd9%3A0xee17a001d166f686!2sPalestine!5e1!3m2!1sen!2sus!4v1722554090479!5m2!1sen!2sus"
+    },
+    {
+      "name": "Bangladesh",
+      "unMember": true,
+      "capital": "Dhaka",
+      "region": "Asia",
+      "area": 147570,
+      "flag": "🇧🇩",
+      "maps": "https://goo.gl/maps/op6gmLbHcvv6rLhH6",
+      "population": 177818044,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ben": "Bengali"
+      },
+      "currencies": {
+        "BDT": {
+          "name": "Bangladeshi taka",
+          "symbol": "৳"
+        }
+      },
+      "fullName": "People's Republic of Bangladesh",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1951316.3816038931!2d90.3443647!3d23.506657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30adaaed80e18ba7%3A0xf2d28e0c4e1fc6b!2sBangladesh!5e1!3m2!1sen!2sus!4v1722554098307!5m2!1sen!2sus"
+    },
+    {
+      "name": "Peru",
+      "unMember": true,
+      "capital": "Lima",
+      "region": "Americas",
+      "area": 1285216,
+      "flag": "🇵🇪",
+      "maps": "https://goo.gl/maps/uDWEUaXNcZTng1fP6",
+      "population": 34922148,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "aym": "Aymara",
+        "que": "Quechua",
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "PEN": {
+          "name": "Peruvian sol",
+          "symbol": "S/ "
+        }
+      },
+      "fullName": "Republic of Peru",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8401084.772222446!2d-75.01950465!3d-9.24353845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c850c05914f5%3A0xf29e011279210648!2sPeru!5e1!3m2!1sen!2sus!4v1722554107628!5m2!1sen!2sus"
+    },
+    {
+      "name": "Singapore",
+      "unMember": true,
+      "capital": "Singapore",
+      "region": "Asia",
+      "area": 710,
+      "flag": "🇸🇬",
+      "maps": "https://goo.gl/maps/QbQt9Y9b5KFzsahV6",
+      "population": 5905748,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "eng": "English",
+        "zho": "Chinese",
+        "msa": "Malay",
+        "tam": "Tamil"
+      },
+      "currencies": {
+        "SGD": {
+          "name": "Singapore dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Singapore",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d132958.97137818675!2d103.84425004999999!3d1.31400005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da11238a8b9375%3A0x887869cf52abf5c4!2sSingapore!5e1!3m2!1sen!2sus!4v1722554114980!5m2!1sen!2sus"
+    },
+    {
+      "name": "Turkey",
+      "unMember": true,
+      "capital": "Ankara",
+      "region": "Asia",
+      "area": 783562,
+      "flag": "🇹🇷",
+      "maps": "https://goo.gl/maps/dXFFraiUDfcB6Quk6",
+      "population": 87926082,
+      "continents": [
+        "Europe",
+        "Asia"
+      ],
+      "languages": {
+        "tur": "Turkish"
+      },
+      "currencies": {
+        "TRY": {
+          "name": "Turkish lira",
+          "symbol": "₺"
+        }
+      },
+      "fullName": "Republic of Turkey",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3303281.771061224!2d35.129329549999994!3d39.0876459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b0155c964f2671%3A0x40d9dbd42a625f2a!2zVMO8cmtpeWU!5e1!3m2!1sen!2sus!4v1722554123241!5m2!1sen!2sus"
+    },
+    {
+      "name": "Afghanistan",
+      "unMember": true,
+      "capital": "Kabul",
+      "region": "Asia",
+      "area": 652230,
+      "flag": "🇦🇫",
+      "maps": "https://goo.gl/maps/BXBGw7yUUFknCfva9",
+      "population": 45047068,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "prs": "Dari",
+        "pus": "Pashto",
+        "tuk": "Turkmen"
+      },
+      "currencies": {
+        "AFN": {
+          "name": "Afghan afghani",
+          "symbol": "؋"
+        }
+      },
+      "fullName": "Islamic Republic of Afghanistan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3530960.6686101677!2d67.7034312!3d33.93403835000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d16eb6f8ff026d%3A0xf3b5460dbe96da78!2sAfghanistan!5e1!3m2!1sen!2sus!4v1722554131852!5m2!1sen!2sus"
+    },
+    {
+      "name": "Cook Islands",
+      "unMember": false,
+      "capital": "Avarua",
+      "region": "Oceania",
+      "area": 236,
+      "flag": "🇨🇰",
+      "maps": "https://goo.gl/maps/nrGZrvWRGB4WHgDC9",
+      "population": 12826,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "rar": "Cook Islands Māori"
+      },
+      "currencies": {
+        "CKD": {
+          "name": "Cook Islands dollar",
+          "symbol": "$"
+        },
+        "NZD": {
+          "name": "New Zealand dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Cook Islands",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4098455.1226909505!2d-160.93872069999998!3d-15.6289158!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71548aefb97bdedd%3A0x24ca50e8808b4d8!2sCook%20Islands!5e1!3m2!1sen!2sus!4v1722554139744!5m2!1sen!2sus"
+    },
+    {
+      "name": "United Kingdom",
+      "unMember": true,
+      "capital": "London",
+      "region": "Europe",
+      "area": 242900,
+      "flag": "🇬🇧",
+      "maps": "https://goo.gl/maps/FoDtc3UKMkFsXAjHA",
+      "population": 69931528,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "GBP": {
+          "name": "British pound",
+          "symbol": "£"
+        }
+      },
+      "fullName": "United Kingdom of Great Britain and Northern Ireland",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4936514.649059347!2d-4.4737716!3d54.55127985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x25a3b1142c791a9%3A0xc4f8a0433288257a!2sUnited%20Kingdom!5e1!3m2!1sen!2sus!4v1722554147648!5m2!1sen!2sus"
+    },
+    {
+      "name": "Zambia",
+      "unMember": true,
+      "capital": "Lusaka",
+      "region": "Africa",
+      "area": 752612,
+      "flag": "🇿🇲",
+      "maps": "https://goo.gl/maps/mweBcqvW8TppZW6q9",
+      "population": 22521915,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "ZMW": {
+          "name": "Zambian kwacha",
+          "symbol": "ZK"
+        }
+      },
+      "fullName": "Republic of Zambia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4144372.627163772!2d27.854190749999997!3d-13.14035085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1940f4a5fcfc0b71%3A0xf19ff9ac7e583e45!2sZambia!5e1!3m2!1sen!2sus!4v1722554155720!5m2!1sen!2sus"
+    },
+    {
+      "name": "Finland",
+      "unMember": true,
+      "capital": "Helsinki",
+      "region": "Europe",
+      "area": 338424,
+      "flag": "🇫🇮",
+      "maps": "https://goo.gl/maps/HjgWDCNKRAYHrkMn8",
+      "population": 5621739,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "fin": "Finnish",
+        "swe": "Swedish"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Finland",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3626205.855439097!2d25.8764543!3d64.78409659999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4681cadf4b32f6dd%3A0x146d63c75a810!2sFinland!5e1!3m2!1sen!2sus!4v1722554163480!5m2!1sen!2sus"
+    },
+    {
+      "name": "Niger",
+      "unMember": true,
+      "capital": "Niamey",
+      "region": "Africa",
+      "area": 1267000,
+      "flag": "🇳🇪",
+      "maps": "https://goo.gl/maps/VKNU2TLsZcgxM49c8",
+      "population": 28814878,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XOF": {
+          "name": "West African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Niger",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4056664.877278849!2d8.080375799999999!3d17.59687785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1199ec7ac6a1af5d%3A0xc933920a158e24d4!2sNiger!5e1!3m2!1sen!2sus!4v1722554172688!5m2!1sen!2sus"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "unMember": false,
+      "capital": "Bissau",
+      "region": "Africa",
+      "area": 36125,
+      "flag": "🇬🇼",
+      "maps": "https://goo.gl/maps/5Wyaz17miUc1zLc67",
+      "population": 2297808,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "por": "Portuguese",
+        "pov": "Upper Guinea Creole"
+      },
+      "currencies": {
+        "XOF": {
+          "name": "West African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Guinea-Bissau",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1041842.7167557352!2d-15.289211700000001!3d11.700773399999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xee43c74af82a9f1%3A0xbbe88e3f571e084e!2sGuinea-Bissau!5e1!3m2!1sen!2sus!4v1722554181101!5m2!1sen!2sus"
+    },
+    {
+      "name": "Azerbaijan",
+      "unMember": true,
+      "capital": "Baku",
+      "region": "Asia",
+      "area": 86600,
+      "flag": "🇦🇿",
+      "maps": "https://goo.gl/maps/az3Zz7ar2aoB9AUc6",
+      "population": 10454855,
+      "continents": [
+        "Europe",
+        "Asia"
+      ],
+      "languages": {
+        "aze": "Azerbaijani"
+      },
+      "currencies": {
+        "AZN": {
+          "name": "Azerbaijani manat",
+          "symbol": "₼"
+        }
+      },
+      "fullName": "Republic of Azerbaijan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1625859.2394460943!2d47.75466659999999!3d40.17599485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40307cd91aa21ddf%3A0xe6c9526b3e83cd08!2sAzerbaijan!5e1!3m2!1sen!2sus!4v1722554188422!5m2!1sen!2sus"
+    },
+    {
+      "name": "Djibouti",
+      "unMember": true,
+      "capital": "Djibouti",
+      "region": "Africa",
+      "area": 23200,
+      "flag": "🇩🇯",
+      "maps": "https://goo.gl/maps/V1HWfzN3bS1kwf4C6",
+      "population": 1199459,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "fra": "French"
+      },
+      "currencies": {
+        "DJF": {
+          "name": "Djiboutian franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Djibouti",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d520708.424460753!2d42.627373!3d11.8133251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1622d46734f9f601%3A0x1472bba7ef0f5b88!2sDjibouti!5e1!3m2!1sen!2sus!4v1722554196260!5m2!1sen!2sus"
+    },
+    {
+      "name": "North Korea",
+      "unMember": true,
+      "capital": "Pyongyang",
+      "region": "Asia",
+      "area": 120538,
+      "flag": "🇰🇵",
+      "maps": "https://goo.gl/maps/9q5T2DMeH5JL7Tky6",
+      "population": 26633691,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "kor": "Korean"
+      },
+      "currencies": {
+        "KPW": {
+          "name": "North Korean won",
+          "symbol": "₩"
+        }
+      },
+      "fullName": "Democratic People's Republic of Korea",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1622874.81665891!2d127.42408859999998!3d40.30039505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357e02dae64f4337%3A0x3a0b871c3e1d861c!2sNorth%20Korea!5e1!3m2!1sen!2sus!4v1722554203878!5m2!1sen!2sus"
+    },
+    {
+      "name": "Mauritius",
+      "unMember": true,
+      "capital": "Port Louis",
+      "region": "Africa",
+      "area": 2040,
+      "flag": "🇲🇺",
+      "maps": "https://goo.gl/maps/PpKtZ4W3tir5iGrz7",
+      "population": 1265059,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "fra": "French",
+        "mfe": "Mauritian Creole"
+      },
+      "currencies": {
+        "MUR": {
+          "name": "Mauritian rupee",
+          "symbol": "₨"
+        }
+      },
+      "fullName": "Republic of Mauritius",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4102494.009092651!2d59.019111099999996!3d-15.425793849999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x217c504df94474c9%3A0x4203d9c2116bd031!2sMauritius!5e1!3m2!1sen!2sus!4v1722554211851!5m2!1sen!2sus"
+    },
+    {
+      "name": "Colombia",
+      "unMember": true,
+      "capital": "Bogotá",
+      "region": "Americas",
+      "area": 1141748,
+      "flag": "🇨🇴",
+      "maps": "https://goo.gl/maps/zix9qNFX69E9yZ2M6",
+      "population": 53936226,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "COP": {
+          "name": "Colombian peso",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8466189.596343135!2d-74.33900609999999!3d5.92191385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e15a43aae1594a3%3A0x9a0d9a04eff2a340!2sColombia!5e1!3m2!1sen!2sus!4v1722554220069!5m2!1sen!2sus"
+    },
+    {
+      "name": "Greece",
+      "unMember": true,
+      "capital": "Athens",
+      "region": "Europe",
+      "area": 131990,
+      "flag": "🇬🇷",
+      "maps": "https://goo.gl/maps/LHGcAvuRyD2iKECC6",
+      "population": 9897116,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "ell": "Greek"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Hellenic Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3346909.4988706587!2d24.324433900000002!3d38.14652525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x135b4ac711716c63%3A0x363a1775dc9a2d1d!2sGreece!5e1!3m2!1sen!2sus!4v1722554227585!5m2!1sen!2sus"
+    },
+    {
+      "name": "Croatia",
+      "unMember": true,
+      "capital": "Zagreb",
+      "region": "Europe",
+      "area": 56594,
+      "flag": "🇭🇷",
+      "maps": "https://goo.gl/maps/qSG6xTKUmrYpwmGQ6",
+      "population": 3822345,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "hrv": "Croatian"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Croatia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1519112.9620181296!2d16.40613835!3d44.44676455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x133441080add95ed%3A0xa0f3c024e1661b7f!2sCroatia!5e1!3m2!1sen!2sus!4v1722554235829!5m2!1sen!2sus"
+    },
+    {
+      "name": "Morocco",
+      "unMember": true,
+      "capital": "Rabat",
+      "region": "Africa",
+      "area": 446550,
+      "flag": "🇲🇦",
+      "maps": "https://goo.gl/maps/6oMv3dyBZg3iaXQ5A",
+      "population": 38762441,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "ber": "Berber"
+      },
+      "currencies": {
+        "MAD": {
+          "name": "Moroccan dirham",
+          "symbol": "د.م."
+        }
+      },
+      "fullName": "Kingdom of Morocco",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3616945.9297276936!2d-7.150687899999999!3d31.800834649999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0b88619651c58d%3A0xd9d39381c42cffc3!2sMorocco!5e1!3m2!1sen!2sus!4v1722554243998!5m2!1sen!2sus"
+    },
+    {
+      "name": "Algeria",
+      "unMember": true,
+      "capital": "Algiers",
+      "region": "Africa",
+      "area": 2381741,
+      "flag": "🇩🇿",
+      "maps": "https://goo.gl/maps/RsAyAfyaiNVb8DpW8",
+      "population": 48028334,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "DZD": {
+          "name": "Algerian dinar",
+          "symbol": "د.ج"
+        }
+      },
+      "fullName": "People's Democratic Republic of Algeria",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7508680.668171862!2d1.666194049999999!3d28.094873449999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd7e8a6a28037bd1%3A0x7140bee3abd7f8a2!2sAlgeria!5e1!3m2!1sen!2sus!4v1722554251031!5m2!1sen!2sus"
+    },
+    {
+      "name": "Antarctica",
+      "unMember": false,
+      "capital": "No official capital",
+      "region": "Antarctic",
+      "area": 14000000,
+      "flag": "🇦🇶",
+      "maps": "https://goo.gl/maps/kyBuJriu4itiXank7",
+      "population": 1000,
+      "continents": [
+        "Antarctica"
+      ],
+      "languages": {
+        "none": "No official language"
+      },
+      "currencies": {
+        "none": {
+          "name": "No official currency",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Antarctica",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7275676.929418746!2d99.140625!3d-77.6608147!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xb09dff882a7809e1%3A0xb08d0a385dc8c7c7!2sAntarctica!5e1!3m2!1sen!2sus!4v1722554260587!5m2!1sen!2sus"
+    },
+    {
+      "name": "Netherlands",
+      "unMember": true,
+      "capital": "Amsterdam",
+      "region": "Europe",
+      "area": 41850,
+      "flag": "🇳🇱",
+      "maps": "https://goo.gl/maps/Hv6zQswGhFxoVVBm6",
+      "population": 18448775,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "nld": "Dutch"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Kingdom of the Netherlands",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1303825.5361831542!2d5.27937025!3d52.21299185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609c3db87e4bb%3A0xb3a175ceffbd0a9f!2sNetherlands!5e1!3m2!1sen!2sus!4v1722554269058!5m2!1sen!2sus"
+    },
+    {
+      "name": "Sudan",
+      "unMember": true,
+      "capital": "Khartoum",
+      "region": "Africa",
+      "area": 1886068,
+      "flag": "🇸🇩",
+      "maps": "https://goo.gl/maps/bNW7YUJCaqR8zcXn7",
+      "population": 53282719,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "eng": "English"
+      },
+      "currencies": {
+        "SDG": {
+          "name": "Sudanese pound",
+          "symbol": "ج.س"
+        }
+      },
+      "fullName": "Republic of the Sudan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4097211.151660168!2d30.2542172!3d15.690960449999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15d91cc41072b195%3A0xd2bf70462a612b37!2sSudan!5e1!3m2!1sen!2sus!4v1722554276198!5m2!1sen!2sus"
+    },
+    {
+      "name": "Fiji",
+      "unMember": true,
+      "capital": "Suva",
+      "region": "Oceania",
+      "area": 18272,
+      "flag": "🇫🇯",
+      "maps": "https://goo.gl/maps/r9fhDqoLZdg1zmE99",
+      "population": 937282,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "fij": "Fijian",
+        "hif": "Fiji Hindi"
+      },
+      "currencies": {
+        "FJD": {
+          "name": "Fijian dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Fiji",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4077618.878888051!2d179.46166995!3d-16.63842385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6e1990fd703cdc5d%3A0x9e9c319946ef5b93!2sFiji!5e1!3m2!1sen!2sus!4v1722554284185!5m2!1sen!2sus"
+    },
+    {
+      "name": "Liechtenstein",
+      "unMember": true,
+      "capital": "Vaduz",
+      "region": "Europe",
+      "area": 160,
+      "flag": "🇱🇮",
+      "maps": "https://goo.gl/maps/KNuHeiJzAPodwM7y6",
+      "population": 40368,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "deu": "German"
+      },
+      "currencies": {
+        "CHF": {
+          "name": "Swiss franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Principality of Liechtenstein",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d90430.53062907992!2d9.5536876!3d47.159501150000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479b31441d472ffd%3A0x60eab536dd5ab189!2sLiechtenstein!5e1!3m2!1sen!2sus!4v1722554291993!5m2!1sen!2sus"
+    },
+    {
+      "name": "Nepal",
+      "unMember": true,
+      "capital": "Kathmandu",
+      "region": "Asia",
+      "area": 147181,
+      "flag": "🇳🇵",
+      "maps": "https://goo.gl/maps/UMj2zpbQp7B5c3yT7",
+      "population": 29629410,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "nep": "Nepali"
+      },
+      "currencies": {
+        "NPR": {
+          "name": "Nepalese rupee",
+          "symbol": "₨"
+        }
+      },
+      "fullName": "Federal Democratic Republic of Nepal",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1871851.8822520652!2d84.13015055000001!3d28.397454999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3995e8c77d2e68cf%3A0x34a29abcd0cc86de!2sNepal!5e1!3m2!1sen!2sus!4v1722554301555!5m2!1sen!2sus"
+    },
+    {
+      "name": "Puerto Rico",
+      "unMember": false,
+      "capital": "San Juan",
+      "region": "Americas",
+      "area": 8870,
+      "flag": "🇵🇷",
+      "maps": "https://goo.gl/maps/sygfDbtwn389wu8x5",
+      "population": 3222688,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English",
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Commonwealth of Puerto Rico",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1010596.9451711116!2d-66.6650636!3d18.221934800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c0296261b92a7f9%3A0xf336ec2818049b1a!2sPuerto%20Rico!5e1!3m2!1sen!2sus!4v1722554308781!5m2!1sen!2sus"
+    },
+    {
+      "name": "Georgia",
+      "unMember": true,
+      "capital": "Tbilisi",
+      "region": "Asia",
+      "area": 69700,
+      "flag": "🇬🇪",
+      "maps": "https://goo.gl/maps/bvCaGBePR1ZEDK5cA",
+      "population": 3804642,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "kat": "Georgian"
+      },
+      "currencies": {
+        "GEL": {
+          "name": "lari",
+          "symbol": "₾"
+        }
+      },
+      "fullName": "Georgia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1573341.0174958736!2d43.357659500000004!3d42.32089145!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40440cd7e64f626b%3A0x4f907964122d4ac2!2sGeorgia!5e1!3m2!1sen!2sus!4v1722554316431!5m2!1sen!2sus"
+    },
+    {
+      "name": "Pakistan",
+      "unMember": true,
+      "capital": "Islamabad",
+      "region": "Asia",
+      "area": 881912,
+      "flag": "🇵🇰",
+      "maps": "https://goo.gl/maps/5LYujdfR5yLUXoERA",
+      "population": 259299792,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "eng": "English",
+        "urd": "Urdu"
+      },
+      "currencies": {
+        "PKR": {
+          "name": "Pakistani rupee",
+          "symbol": "₨"
+        }
+      },
+      "fullName": "Islamic Republic of Pakistan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672082.590155123!2d68.9966984!3d30.36295725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38db52d2f8fd751f%3A0x46b7a1f7e614925c!2sPakistan!5e1!3m2!1sen!2sus!4v1722554324485!5m2!1sen!2sus"
+    },
+    {
+      "name": "Monaco",
+      "unMember": true,
+      "capital": "Monaco",
+      "region": "Europe",
+      "area": 2.02,
+      "flag": "🇲🇨",
+      "maps": "https://goo.gl/maps/DGpndDot28bYdXYn7",
+      "population": 38087,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Principality of Monaco",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12011.191277745465!2d7.42585245!3d43.7378514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12cdc26f7b3f8531%3A0x74f7784c3ac49cfc!2sMonaco!5e1!3m2!1sen!2sus!4v1722554332329!5m2!1sen!2sus"
+    },
+    {
+      "name": "Botswana",
+      "unMember": true,
+      "capital": "Gaborone",
+      "region": "Africa",
+      "area": 582000,
+      "flag": "🇧🇼",
+      "maps": "https://goo.gl/maps/E364KeLy6N4JwxwQ8",
+      "population": 2603388,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "tsn": "Tswana"
+      },
+      "currencies": {
+        "BWP": {
+          "name": "Botswana pula",
+          "symbol": "P"
+        }
+      },
+      "fullName": "Republic of Botswana",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3936304.685890575!2d24.6871035!3d-22.342840849999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ea44321d1452211%3A0xf1647c2a8715af7b!2sBotswana!5e1!3m2!1sen!2sus!4v1722554340287!5m2!1sen!2sus"
+    },
+    {
+      "name": "Lebanon",
+      "unMember": true,
+      "capital": "Beirut",
+      "region": "Asia",
+      "area": 10452,
+      "flag": "🇱🇧",
+      "maps": "https://goo.gl/maps/Sz5VCU8UFBqMyTdc9",
+      "population": 5897467,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "fra": "French"
+      },
+      "currencies": {
+        "LBP": {
+          "name": "Lebanese pound",
+          "symbol": "ل.ل"
+        }
+      },
+      "fullName": "Lebanese Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d441683.31371728895!2d35.84741004999999!3d33.8735578!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f17028422aaad%3A0xcc7d34096c00f970!2sLebanon!5e1!3m2!1sen!2sus!4v1722554348204!5m2!1sen!2sus"
+    },
+    {
+      "name": "Papua New Guinea",
+      "unMember": true,
+      "capital": "Port Moresby",
+      "region": "Oceania",
+      "area": 462840,
+      "flag": "🇵🇬",
+      "maps": "https://goo.gl/maps/ChGmzZBjZ3vnBwR2A",
+      "population": 10947848,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "hmo": "Hiri Motu",
+        "tpi": "Tok Pisin"
+      },
+      "currencies": {
+        "PGK": {
+          "name": "Papua New Guinean kina",
+          "symbol": "K"
+        }
+      },
+      "fullName": "Independent State of Papua New Guinea",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4208189.7022114815!2d148.03527825!3d-8.57889265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x68fd3d34838059d7%3A0x8caccb485b320c25!2sPapua%20Region!5e1!3m2!1sen!2sus!4v1722554356086!5m2!1sen!2sus"
+    },
+    {
+      "name": "Dominican Republic",
+      "unMember": true,
+      "capital": "Santo Domingo",
+      "region": "Americas",
+      "area": 48671,
+      "flag": "🇩🇴",
+      "maps": "https://goo.gl/maps/soxooTHxEeiAbn3UA",
+      "population": 11609500,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "DOP": {
+          "name": "Dominican peso",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Dominican Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1007964.9127028586!2d-70.130055!3d18.6698995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf8838def1b6f5%3A0xa6020f24060df7e0!2sDominican%20Republic!5e1!3m2!1sen!2sus!4v1722554364754!5m2!1sen!2sus"
+    },
+    {
+      "name": "Qatar",
+      "unMember": true,
+      "capital": "Doha",
+      "region": "Asia",
+      "area": 11586,
+      "flag": "🇶🇦",
+      "maps": "https://goo.gl/maps/ZV76Y49z7LLUZ2KQ6",
+      "population": 3173559,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "QAR": {
+          "name": "Qatari riyal",
+          "symbol": "ر.ق"
+        }
+      },
+      "fullName": "State of Qatar",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d480774.86718784494!2d51.58400005!3d25.3441055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45c534ffdce87f%3A0x1cfa88cf812b4032!2sQatar!5e1!3m2!1sen!2sus!4v1722554373450!5m2!1sen!2sus"
+    },
+    {
+      "name": "Madagascar",
+      "unMember": true,
+      "capital": "Antananarivo",
+      "region": "Africa",
+      "area": 587041,
+      "flag": "🇲🇬",
+      "maps": "https://goo.gl/maps/AHQh2ABBaFW6Ngj26",
+      "population": 33522052,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French",
+        "mlg": "Malagasy"
+      },
+      "currencies": {
+        "MGA": {
+          "name": "Malagasy ariary",
+          "symbol": "Ar"
+        }
+      },
+      "fullName": "Republic of Madagascar",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4028137.8114425237!2d46.86765005!3d-18.82579995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21d1a4e3ea238545%3A0x5244e3c1977b1388!2sMadagascar!5e1!3m2!1sen!2sus!4v1722554380815!5m2!1sen!2sus"
+    },
+    {
+      "name": "India",
+      "unMember": true,
+      "capital": "New Delhi",
+      "region": "Asia",
+      "area": 3287590,
+      "flag": "🇮🇳",
+      "maps": "https://goo.gl/maps/WSk3fLwG4vtPQetp7",
+      "population": 1476625576,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "eng": "English",
+        "hin": "Hindi",
+        "tam": "Tamil"
+      },
+      "currencies": {
+        "INR": {
+          "name": "Indian rupee",
+          "symbol": "₹"
+        }
+      },
+      "fullName": "Republic of India",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7942648.603533217!2d82.75252935!3d21.0680074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30635ff06b92b791%3A0xd78c4fa1854213a6!2sIndia!5e1!3m2!1sen!2sus!4v1722554388871!5m2!1sen!2sus"
+    },
+    {
+      "name": "Syria",
+      "unMember": true,
+      "capital": "Damascus",
+      "region": "Asia",
+      "area": 185180,
+      "flag": "🇸🇾",
+      "maps": "https://goo.gl/maps/Xe3VnFbwdb4nv2SM9",
+      "population": 26472497,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "SYP": {
+          "name": "Syrian pound",
+          "symbol": "£"
+        }
+      },
+      "fullName": "Syrian Arab Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1747350.3978596085!2d36.7594741!3d34.7988466!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1518e6dc413cc6a7%3A0x877546f4882af620!2sSyria!5e1!3m2!1sen!2sus!4v1722554396901!5m2!1sen!2sus"
+    },
+    {
+      "name": "Montenegro",
+      "unMember": true,
+      "capital": "Podgorica",
+      "region": "Europe",
+      "area": 13812,
+      "flag": "🇲🇪",
+      "maps": "https://goo.gl/maps/4THX1fM7WqANuPbB8",
+      "population": 626233,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "cnr": "Montenegrin"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Montenegro",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d781989.5176683993!2d19.39335905!3d42.69396509999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x134c3217242c1fcb%3A0x384c9d866effd346!2sMontenegro!5e1!3m2!1sen!2sus!4v1722554405049!5m2!1sen!2sus"
+    },
+    {
+      "name": "Eswatini",
+      "unMember": true,
+      "capital": "Mbabane",
+      "region": "Africa",
+      "area": 17364,
+      "flag": "🇸🇿",
+      "maps": "https://goo.gl/maps/cUY79eqQihFSE8hV6",
+      "population": 1269859,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "ssw": "Swazi"
+      },
+      "currencies": {
+        "SZL": {
+          "name": "Swazi lilangeni",
+          "symbol": "L"
+        },
+        "ZAR": {
+          "name": "South African rand",
+          "symbol": "R"
+        }
+      },
+      "fullName": "Kingdom of Eswatini",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d476010.2124625345!2d31.46277335!3d-26.517660999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ee8cee147320f07%3A0xc13dc62f180d7069!2sEswatini!5e1!3m2!1sen!2sus!4v1722554413556!5m2!1sen!2sus"
+    },
+    {
+      "name": "Paraguay",
+      "unMember": true,
+      "capital": "Asunción",
+      "region": "Americas",
+      "area": 406752,
+      "flag": "🇵🇾",
+      "maps": "https://goo.gl/maps/JtnqG73WJn1Gx6mz6",
+      "population": 7095279,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "grn": "Guaraní",
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "PYG": {
+          "name": "Paraguayan guaraní",
+          "symbol": "₲"
+        }
+      },
+      "fullName": "Republic of Paraguay",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3904389.2932480904!2d-58.45043874999999!3d-23.447296399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x945c083490f13d63%3A0xb3faff611d582ef3!2sParaguay!5e1!3m2!1sen!2sus!4v1722554422636!5m2!1sen!2sus"
+    },
+    {
+      "name": "El Salvador",
+      "unMember": true,
+      "capital": "San Salvador",
+      "region": "Americas",
+      "area": 21041,
+      "flag": "🇸🇻",
+      "maps": "https://goo.gl/maps/cZnCEi5sEMQtKKcB7",
+      "population": 6391254,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of El Salvador",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d516732.70605032466!2d-88.93024999999999!3d13.748978300000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f6327a659640657%3A0x6f9a16eb98854832!2sEl%20Salvador!5e1!3m2!1sen!2sus!4v1722554430710!5m2!1sen!2sus"
+    },
+    {
+      "name": "Ukraine",
+      "unMember": true,
+      "capital": "Kyiv",
+      "region": "Europe",
+      "area": 603500,
+      "flag": "🇺🇦",
+      "maps": "https://goo.gl/maps/DvgJMiPJ7aozKFZv7",
+      "population": 39535848,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "ukr": "Ukrainian"
+      },
+      "currencies": {
+        "UAH": {
+          "name": "Ukrainian hryvnia",
+          "symbol": "₴"
+        }
+      },
+      "fullName": "Ukraine",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2829090.770904257!2d31.182437349999997!3d48.33606545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d1d9c154700e8f%3A0x1068488f64010!2sUkraine!5e1!3m2!1sen!2sus!4v1722554438641!5m2!1sen!2sus"
+    },
+    {
+      "name": "Isle of Man",
+      "unMember": false,
+      "capital": "Douglas",
+      "region": "Europe",
+      "area": 572,
+      "flag": "🇮🇲",
+      "maps": "https://goo.gl/maps/4DqVHDgVaFgnh8ZV8",
+      "population": 84054,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "eng": "English",
+        "glv": "Manx"
+      },
+      "currencies": {
+        "GBP": {
+          "name": "British pound",
+          "symbol": "£"
+        },
+        "IMP": {
+          "name": "Manx pound",
+          "symbol": "£"
+        }
+      },
+      "fullName": "Isle of Man",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d155486.94026827381!2d-4.57213955!3d54.22780635!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48638530442e81d5%3A0xea025bbcf1f0e00d!2sIsle%20of%20Man!5e1!3m2!1sen!2sus!4v1722554446825!5m2!1sen!2sus"
+    },
+    {
+      "name": "Namibia",
+      "unMember": true,
+      "capital": "Windhoek",
+      "region": "Africa",
+      "area": 825615,
+      "flag": "🇳🇦",
+      "maps": "https://goo.gl/maps/oR1i8BFEYX3EY83WA",
+      "population": 3153246,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "afr": "Afrikaans",
+        "deu": "German",
+        "eng": "English",
+        "her": "Herero",
+        "hgm": "Khoekhoe",
+        "kwn": "Kwangali",
+        "loz": "Lozi",
+        "ndo": "Ndonga",
+        "tsn": "Tswana"
+      },
+      "currencies": {
+        "NAD": {
+          "name": "Namibian dollar",
+          "symbol": "$"
+        },
+        "ZAR": {
+          "name": "South African rand",
+          "symbol": "R"
+        }
+      },
+      "fullName": "Republic of Namibia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918445.574062324!2d18.365725949999998!3d-22.967061899999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1bf53c7e6ed37521%3A0xd3b9e5a5a8ecb261!2sNamibia!5e1!3m2!1sen!2sus!4v1722554454885!5m2!1sen!2sus"
+    },
+    {
+      "name": "United Arab Emirates",
+      "unMember": true,
+      "capital": "Abu Dhabi",
+      "region": "Asia",
+      "area": 83600,
+      "flag": "🇦🇪",
+      "maps": "https://goo.gl/maps/AZZTDA6GzVAnKMVd8",
+      "population": 11574682,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "AED": {
+          "name": "United Arab Emirates dirham",
+          "symbol": "د.إ"
+        }
+      },
+      "fullName": "United Arab Emirates",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d969275.8009946478!2d53.94857525!3d24.354006899999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5e48dfb1ab12bd%3A0x33d32f56c0080aa7!2sUnited%20Arab%20Emirates!5e1!3m2!1sen!2sus!4v1722554462784!5m2!1sen!2sus"
+    },
+    {
+      "name": "Bulgaria",
+      "unMember": true,
+      "capital": "Sofia",
+      "region": "Europe",
+      "area": 110879,
+      "flag": "🇧🇬",
+      "maps": "https://goo.gl/maps/F5uAhDGWzc3BrHfm9",
+      "population": 6667660,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "bul": "Bulgarian"
+      },
+      "currencies": {
+        "BGN": {
+          "name": "Bulgarian lev",
+          "symbol": "лв"
+        }
+      },
+      "fullName": "Republic of Bulgaria",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1563186.8901926654!2d25.54317835!3d42.725411!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a8fec1c85bf089%3A0xa01269bf4c10!2sBulgaria!5e1!3m2!1sen!2sus!4v1722554470711!5m2!1sen!2sus"
+    },
+    {
+      "name": "Greenland",
+      "unMember": false,
+      "capital": "Nuuk",
+      "region": "Americas",
+      "area": 2166086,
+      "flag": "🇬🇱",
+      "maps": "https://goo.gl/maps/j3289UPEQXt1ceSy8",
+      "population": 55629,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "kal": "Greenlandic"
+      },
+      "currencies": {
+        "DKK": {
+          "name": "krone",
+          "symbol": "kr."
+        }
+      },
+      "fullName": "Greenland",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9049870.644821601!2d-60.5136514!3d74.5849395!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4ea20dbbe3c07715%3A0x34cf9d830114e218!2sGreenland!5e1!3m2!1sen!2sus!4v1722554479515!5m2!1sen!2sus"
+    },
+    {
+      "name": "Germany",
+      "unMember": true,
+      "capital": "Berlin",
+      "region": "Europe",
+      "area": 357114,
+      "flag": "🇩🇪",
+      "maps": "https://goo.gl/maps/mD9FBMq1nvXUBrkv6",
+      "population": 83644258,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "deu": "German"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Federal Republic of Germany",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2668104.625917031!2d10.454119350000001!3d51.17580699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479a721ec2b1be6b%3A0x75e85d6b8e91e55b!2sGermany!5e1!3m2!1sen!2sus!4v1722554489141!5m2!1sen!2sus"
+    },
+    {
+      "name": "Cambodia",
+      "unMember": true,
+      "capital": "Phnom Penh",
+      "region": "Asia",
+      "area": 181035,
+      "flag": "🇰🇭",
+      "maps": "https://goo.gl/maps/nztQtFSrUXZymJaW8",
+      "population": 18051219,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "khm": "Khmer"
+      },
+      "currencies": {
+        "KHR": {
+          "name": "Cambodian riel",
+          "symbol": "៛"
+        },
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Kingdom of Cambodia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2080273.5832662582!2d104.98244509999999!3d12.145439549999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310787bfd4dc3743%3A0xe4b7bfe089f41253!2sCambodia!5e1!3m2!1sen!2sus!4v1722554496850!5m2!1sen!2sus"
+    },
+    {
+      "name": "Iraq",
+      "unMember": true,
+      "capital": "Baghdad",
+      "region": "Asia",
+      "area": 438317,
+      "flag": "🇮🇶",
+      "maps": "https://goo.gl/maps/iL8Bmy1sUCW9fUk18",
+      "population": 48007437,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "arc": "Aramaic",
+        "ckb": "Sorani"
+      },
+      "currencies": {
+        "IQD": {
+          "name": "Iraqi dinar",
+          "symbol": "ع.د"
+        }
+      },
+      "fullName": "Republic of Iraq",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3560255.408126349!2d43.714386999999995!3d33.220926399999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1557823d54f54a11%3A0x6da561bba2061602!2sIraq!5e1!3m2!1sen!2sus!4v1722554505567!5m2!1sen!2sus"
+    },
+    {
+      "name": "Sweden",
+      "unMember": true,
+      "capital": "Stockholm",
+      "region": "Europe",
+      "area": 450295,
+      "flag": "🇸🇪",
+      "maps": "https://goo.gl/maps/iqygE491ADVgnBW39",
+      "population": 10701046,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "swe": "Swedish"
+      },
+      "currencies": {
+        "SEK": {
+          "name": "Swedish krona",
+          "symbol": "kr"
+        }
+      },
+      "fullName": "Kingdom of Sweden",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3991633.8711887845!2d17.3787426!3d62.032976700000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465cb2396d35f0f1%3A0x22b8eba28dad6f62!2sSweden!5e1!3m2!1sen!2sus!4v1722554513259!5m2!1sen!2sus"
+    },
+    {
+      "name": "Cuba",
+      "unMember": true,
+      "capital": "Havana",
+      "region": "Americas",
+      "area": 109884,
+      "flag": "🇨🇺",
+      "maps": "https://goo.gl/maps/1dDw1QfZspfMUTm99",
+      "population": 10892659,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "CUC": {
+          "name": "Cuban convertible peso",
+          "symbol": "$"
+        },
+        "CUP": {
+          "name": "Cuban peso",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Cuba",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1979630.7848723757!2d-79.56300005!3d21.5152501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88cd49070f7a4cb5%3A0x798cf7529110a41a!2sCuba!5e1!3m2!1sen!2sus!4v1722554520634!5m2!1sen!2sus"
+    },
+    {
+      "name": "Kyrgyzstan",
+      "unMember": true,
+      "capital": "Bishkek",
+      "region": "Asia",
+      "area": 199951,
+      "flag": "🇰🇬",
+      "maps": "https://goo.gl/maps/SKG8BSMMQVvxkRkB7",
+      "population": 7400464,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "kir": "Kyrgyz",
+        "rus": "Russian"
+      },
+      "currencies": {
+        "KGS": {
+          "name": "Kyrgyzstani som",
+          "symbol": "с"
+        }
+      },
+      "fullName": "Kyrgyz Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1600489.0774690518!2d74.74610580000001!3d41.22357875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3897381dfce927f3%3A0x281058b74e88c433!2sKyrgyzstan!5e1!3m2!1sen!2sus!4v1722554528680!5m2!1sen!2sus"
+    },
+    {
+      "name": "Malaysia",
+      "unMember": true,
+      "capital": "Kuala Lumpur",
+      "region": "Asia",
+      "area": 330803,
+      "flag": "🇲🇾",
+      "maps": "https://goo.gl/maps/qrY1PNeUXGyXDcPy6",
+      "population": 36385115,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "eng": "English",
+        "msa": "Malay"
+      },
+      "currencies": {
+        "MYR": {
+          "name": "Malaysian ringgit",
+          "symbol": "RM"
+        }
+      },
+      "fullName": "Malaysia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4244697.815010381!2d109.61814849999999!3d4.1406339999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3034d3975f6730af%3A0x745969328211cd8!2sMalaysia!5e1!3m2!1sen!2sus!4v1722554537996!5m2!1sen!2sus"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "unMember": true,
+      "capital": "São Tomé",
+      "region": "Africa",
+      "area": 964,
+      "flag": "🇸🇹",
+      "maps": "https://goo.gl/maps/9EUppm13RtPX9oF46",
+      "population": 244994,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "por": "Portuguese"
+      },
+      "currencies": {
+        "STN": {
+          "name": "São Tomé and Príncipe dobra",
+          "symbol": "Db"
+        }
+      },
+      "fullName": "Democratic Republic of São Tomé and Príncipe",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d531910.3448453806!2d6.99348445!3d0.8986459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1070ecf90b9ad889%3A0x6251230c557630ea!2zU8OjbyBUb23DqSBhbmQgUHLDrW5jaXBl!5e1!3m2!1sen!2sus!4v1722554547758!5m2!1sen!2sus"
+    },
+    {
+      "name": "Cyprus",
+      "unMember": true,
+      "capital": "Nicosia",
+      "region": "Europe",
+      "area": 9251,
+      "flag": "🇨🇾",
+      "maps": "https://goo.gl/maps/77hPBRdLid8yD5Bm7",
+      "population": 1382334,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "ell": "Greek",
+        "tur": "Turkish"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Cyprus",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d434868.209928799!2d33.425200000000004!3d35.168800000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14de1767ca494d55%3A0x324c3c807fc4146e!2sCyprus!5e1!3m2!1sen!2sus!4v1722554557545!5m2!1sen!2sus"
+    },
+    {
+      "name": "Canada",
+      "unMember": true,
+      "capital": "Ottawa",
+      "region": "Americas",
+      "area": 9984670,
+      "flag": "🇨🇦",
+      "maps": "https://goo.gl/maps/jmEVLugreeqiZXxbA",
+      "population": 40467728,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English",
+        "fra": "French"
+      },
+      "currencies": {
+        "CAD": {
+          "name": "Canadian dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Canada",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19038533.04212022!2d-96!3d56!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4b0d03d337cc6ad9%3A0x9968b72aa2438fa5!2sCanada!5e1!3m2!1sen!2sus!4v1722554567238!5m2!1sen!2sus"
+    },
+    {
+      "name": "Malawi",
+      "unMember": true,
+      "capital": "Lilongwe",
+      "region": "Africa",
+      "area": 118484,
+      "flag": "🇲🇼",
+      "maps": "https://goo.gl/maps/mc6z83pW9m98X2Ef6",
+      "population": 22785535,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "nya": "Chewa"
+      },
+      "currencies": {
+        "MWK": {
+          "name": "Malawian kwacha",
+          "symbol": "MK"
+        }
+      },
+      "fullName": "Republic of Malawi",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2071270.582311651!2d34.29554675!3d-13.248374400000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18d85bdd9313c0d7%3A0x44a32e1729668543!2sMalawi!5e1!3m2!1sen!2sus!4v1722554574972!5m2!1sen!2sus"
+    },
+    {
+      "name": "Saudi Arabia",
+      "unMember": true,
+      "capital": "Riyadh",
+      "region": "Asia",
+      "area": 2149690,
+      "flag": "🇸🇦",
+      "maps": "https://goo.gl/maps/5PSjvdJ1AyaLFRrG9",
+      "population": 35165787,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "SAR": {
+          "name": "Saudi riyal",
+          "symbol": "ر.س"
+        }
+      },
+      "fullName": "Kingdom of Saudi Arabia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7762263.958861723!2d45.07408335!3d24.222141999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15e7b33fe7952a41%3A0x5960504bc21ab69b!2sSaudi%20Arabia!5e1!3m2!1sen!2sus!4v1722554583655!5m2!1sen!2sus"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "unMember": true,
+      "capital": "Sarajevo",
+      "region": "Europe",
+      "area": 51209,
+      "flag": "🇧🇦",
+      "maps": "https://www.google.com/maps/place/Bosnia+and+Herzegovina",
+      "population": 3114242,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "bos": "Bosnian",
+        "hrv": "Croatian",
+        "srp": "Serbian"
+      },
+      "currencies": {
+        "BAM": {
+          "name": "Bosnia and Herzegovina convertible mark",
+          "symbol": "KM"
+        }
+      },
+      "fullName": "Bosnia and Herzegovina",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d766425.6309994444!2d17.6762169!3d43.915984099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x134ba215c737a9d7%3A0x6df7e20343b7e90c!2sBosnia%20and%20Herzegovina!5e1!3m2!1sen!2sus!4v1722554591711!5m2!1sen!2sus"
+    },
+    {
+      "name": "Ethiopia",
+      "unMember": true,
+      "capital": "Addis Ababa",
+      "region": "Africa",
+      "area": 1104300,
+      "flag": "🇪🇹",
+      "maps": "https://goo.gl/maps/2Q4hQWCbhuZLj3fG6",
+      "population": 138902185,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "amh": "Amharic"
+      },
+      "currencies": {
+        "ETB": {
+          "name": "Ethiopian birr",
+          "symbol": "Br"
+        }
+      },
+      "fullName": "Federal Democratic Republic of Ethiopia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4201662.565329616!2d40.49939505!3d9.1491755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1635d0cedd6cfd2b%3A0x7bf6a67f5348c55a!2sEthiopia!5e1!3m2!1sen!2sus!4v1722554599718!5m2!1sen!2sus"
+    },
+    {
+      "name": "Spain",
+      "unMember": true,
+      "capital": "Madrid",
+      "region": "Europe",
+      "area": 505992,
+      "flag": "🇪🇸",
+      "maps": "https://goo.gl/maps/138JaXW8EZzRVitY9",
+      "population": 47850793,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "spa": "Spanish",
+        "cat": "Catalan",
+        "eus": "Basque",
+        "glc": "Galician"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Kingdom of Spain",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6904090.020955046!2d-6.971336949999999!3d35.79275935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc42e3783261bc8b%3A0xa6ec2c940768a3ec!2sSpain!5e1!3m2!1sen!2sus!4v1722554609493!5m2!1sen!2sus"
+    },
+    {
+      "name": "Slovenia",
+      "unMember": true,
+      "capital": "Ljubljana",
+      "region": "Europe",
+      "area": 20273,
+      "flag": "🇸🇮",
+      "maps": "https://goo.gl/maps/7zgFmswcCJh5L5D49",
+      "population": 2114574,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "slv": "Slovene"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Slovenia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d737089.0092827147!2d14.9860647!3d46.1490777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476524e75e968361%3A0xe740451e25e2d465!2sSlovenia!5e1!3m2!1sen!2sus!4v1722554617313!5m2!1sen!2sus"
+    },
+    {
+      "name": "Oman",
+      "unMember": true,
+      "capital": "Muscat",
+      "region": "Asia",
+      "area": 309500,
+      "flag": "🇴🇲",
+      "maps": "https://goo.gl/maps/L2BoXoAwDDwWecnw5",
+      "population": 5671458,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "OMR": {
+          "name": "Omani rial",
+          "symbol": "ر.ع."
+        }
+      },
+      "fullName": "Sultanate of Oman",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959608.801131266!2d56.1519999!3d21.502499999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3dd69f66a9d59bbf%3A0x3a064c7665b1a817!2sOman!5e1!3m2!1sen!2sus!4v1722554625174!5m2!1sen!2sus"
+    },
+    {
+      "name": "San Marino",
+      "unMember": true,
+      "capital": "City of San Marino",
+      "region": "Europe",
+      "area": 61,
+      "flag": "🇸🇲",
+      "maps": "https://goo.gl/maps/rxCVJjm8dVY93RPY8",
+      "population": 33605,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "ita": "Italian"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of San Marino",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47879.947400944235!2d12.460093250000002!3d43.942877949999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132ceb5ff5e63f79%3A0xf39982342010!2sSan%20Marino!5e1!3m2!1sen!2sus!4v1722554633216!5m2!1sen!2sus"
+    },
+    {
+      "name": "Lesotho",
+      "unMember": true,
+      "capital": "Maseru",
+      "region": "Africa",
+      "area": 30355,
+      "flag": "🇱🇸",
+      "maps": "https://goo.gl/maps/H8gJi5mL4Cmd1SF28",
+      "population": 2389336,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "sot": "Sotho"
+      },
+      "currencies": {
+        "LSL": {
+          "name": "Lesotho loti",
+          "symbol": "L"
+        },
+        "ZAR": {
+          "name": "South African rand",
+          "symbol": "R"
+        }
+      },
+      "fullName": "Kingdom of Lesotho",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d924887.7004008541!2d28.23346985!3d-29.623189950000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e8c4827d65f8ceb%3A0x232d57b878d11eb3!2sLesotho!5e1!3m2!1sen!2sus!4v1722554641322!5m2!1sen!2sus"
+    },
+    {
+      "name": "Marshall Islands",
+      "unMember": true,
+      "capital": "Majuro",
+      "region": "Oceania",
+      "area": 181,
+      "flag": "🇲🇭",
+      "maps": "https://goo.gl/maps/A4xLi1XvcX88gi3W8",
+      "population": 35075,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "mah": "Marshallese"
+      },
+      "currencies": {
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of the Marshall Islands",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4196336.608549344!2d166.22863765!3d9.5896166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x650119b22129ca2b%3A0x8b3e03e8aa09b776!2sMarshall%20Islands!5e1!3m2!1sen!2sus!4v1722554651315!5m2!1sen!2sus"
+    },
+    {
+      "name": "Iceland",
+      "unMember": true,
+      "capital": "Reykjavik",
+      "region": "Europe",
+      "area": 103000,
+      "flag": "🇮🇸",
+      "maps": "https://goo.gl/maps/WxFWSQuc3oamNxoE6",
+      "population": 402329,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "isl": "Icelandic"
+      },
+      "currencies": {
+        "ISK": {
+          "name": "Icelandic króna",
+          "symbol": "kr"
+        }
+      },
+      "fullName": "Iceland",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1807714.862098412!2d-19.24805!3d64.86425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48d22b52a3eb6043%3A0x6f8a0434e5c1459a!2sIceland!5e1!3m2!1sen!2sus!4v1722554662034!5m2!1sen!2sus"
+    },
+    {
+      "name": "Luxembourg",
+      "unMember": true,
+      "capital": "Luxembourg",
+      "region": "Europe",
+      "area": 2586,
+      "flag": "🇱🇺",
+      "maps": "https://goo.gl/maps/L6b2AgndgHprt2Ko9",
+      "population": 687448,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "deu": "German",
+        "fra": "French",
+        "ltz": "Luxembourgish"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Grand Duchy of Luxembourg",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d343258.98889820935!2d6.13332!3d49.8153495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479545b9ca212147%3A0x64db60f602d392ef!2sLuxembourg!5e1!3m2!1sen!2sus!4v1722554670102!5m2!1sen!2sus"
+    },
+    {
+      "name": "Argentina",
+      "unMember": true,
+      "capital": "Buenos Aires",
+      "region": "Americas",
+      "area": 2780400,
+      "flag": "🇦🇷",
+      "maps": "https://goo.gl/maps/Z9DXNxhf2o93kvyc6",
+      "population": 46003734,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "grn": "Guaraní",
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "ARS": {
+          "name": "Argentine peso",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Argentine Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13331470.97166242!2d-63.598995699999996!3d-38.451550000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccaf5f5fdc667%3A0x3d2f77992af00fa8!2sArgentina!5e1!3m2!1sen!2sus!4v1722554678115!5m2!1sen!2sus"
+    },
+    {
+      "name": "Nauru",
+      "unMember": true,
+      "capital": "Yaren",
+      "region": "Oceania",
+      "area": 21,
+      "flag": "🇳🇷",
+      "maps": "https://goo.gl/maps/kyAGw6XEJgjSMsTK7",
+      "population": 12101,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "nau": "Nauru"
+      },
+      "currencies": {
+        "AUD": {
+          "name": "Australian dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Nauru",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16623.537174204765!2d166.93515299999999!3d-0.52797995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6f7d1c1f1de45b4d%3A0x59d99df4c5d40a81!2sNauru!5e1!3m2!1sen!2sus!4v1722554687583!5m2!1sen!2sus"
+    },
+    {
+      "name": "Dominica",
+      "unMember": true,
+      "capital": "Roseau",
+      "region": "Americas",
+      "area": 751,
+      "flag": "🇩🇲",
+      "maps": "https://goo.gl/maps/HSKdHYpFC8oHHuyV7",
+      "population": 65511,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "XCD": {
+          "name": "Eastern Caribbean dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Commonwealth of Dominica",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d128202.58004935496!2d-61.35750490000001!3d15.42637325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c14d2faf2155a15%3A0x49b39109053afd3c!2sDominica!5e1!3m2!1sen!2sus!4v1722554802188!5m2!1sen!2sus"
+    },
+    {
+      "name": "Costa Rica",
+      "unMember": true,
+      "capital": "San José",
+      "region": "Americas",
+      "area": 51100,
+      "flag": "🇨🇷",
+      "maps": "https://goo.gl/maps/RFiwytjvNrpfKN7k6",
+      "population": 5174789,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "CRC": {
+          "name": "Costa Rican colón",
+          "symbol": "₡"
+        }
+      },
+      "fullName": "Republic of Costa Rica",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2105834.8050068305!2d-84.93997044999998!3d8.25889965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f92e56221acc925%3A0x6254f72535819a2b!2sCosta%20Rica!5e1!3m2!1sen!2sus!4v1722554809344!5m2!1sen!2sus"
+    },
+    {
+      "name": "Australia",
+      "unMember": true,
+      "capital": "Canberra",
+      "region": "Oceania",
+      "area": 7692024,
+      "flag": "🇦🇺",
+      "maps": "https://goo.gl/maps/DcjaDa7UbhnZTndH6",
+      "population": 27227096,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "AUD": {
+          "name": "Australian dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Commonwealth of Australia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15277216.798056975!2d133.41701195!3d-26.1772288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2b2bfd076787c5df%3A0x538267a1955b1352!2sAustralia!5e1!3m2!1sen!2sus!4v1722554816888!5m2!1sen!2sus"
+    },
+    {
+      "name": "Thailand",
+      "unMember": true,
+      "capital": "Bangkok",
+      "region": "Asia",
+      "area": 513120,
+      "flag": "🇹🇭",
+      "maps": "https://goo.gl/maps/qeU6uqsfW4nCCwzw9",
+      "population": 71559614,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "tha": "Thai"
+      },
+      "currencies": {
+        "THB": {
+          "name": "Thai baht",
+          "symbol": "฿"
+        }
+      },
+      "fullName": "Kingdom of Thailand",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4146077.6161450967!2d101.490104!3d13.038996899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x304d8df747424db1%3A0x9ed72c880757e802!2sThailand!5e1!3m2!1sen!2sus!4v1722554824471!5m2!1sen!2sus"
+    },
+    {
+      "name": "Haiti",
+      "unMember": true,
+      "capital": "Port-au-Prince",
+      "region": "Americas",
+      "area": 27750,
+      "flag": "🇭🇹",
+      "maps": "https://goo.gl/maps/9o13xtjuUdqFnHbn9",
+      "population": 12037506,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "fra": "French",
+        "hat": "Haitian Creole"
+      },
+      "currencies": {
+        "HTG": {
+          "name": "Haitian gourde",
+          "symbol": "G"
+        }
+      },
+      "fullName": "Republic of Haiti",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1005772.9602404383!2d-73.114977!3d19.0352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eb6c6f37fcbbb11%3A0xb51438b24c54f6d3!2sHaiti!5e1!3m2!1sen!2sus!4v1722554832413!5m2!1sen!2sus"
+    },
+    {
+      "name": "Tuvalu",
+      "unMember": true,
+      "capital": "Funafuti",
+      "region": "Oceania",
+      "area": 26,
+      "flag": "🇹🇻",
+      "maps": "https://goo.gl/maps/LbuUxtkgm1dfN1Pn6",
+      "population": 9362,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "tvl": "Tuvaluan"
+      },
+      "currencies": {
+        "AUD": {
+          "name": "Australian dollar",
+          "symbol": "$"
+        },
+        "TVD": {
+          "name": "Tuvaluan dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Tuvalu",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2105563.3263985175!2d177.78076165000002!3d-8.3096325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6fc19cb959b1a04d%3A0x8f6754680707122e!2sTuvalu!5e1!3m2!1sen!2sus!4v1722554840655!5m2!1sen!2sus"
+    },
+    {
+      "name": "Honduras",
+      "unMember": true,
+      "capital": "Tegucigalpa",
+      "region": "Americas",
+      "area": 112492,
+      "flag": "🇭🇳",
+      "maps": "https://goo.gl/maps/BbeJK8Sk2VkMHbdF8",
+      "population": 11184760,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "HNL": {
+          "name": "Honduran lempira",
+          "symbol": "L"
+        }
+      },
+      "fullName": "Republic of Honduras",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2053224.692627128!2d-86.20929115!3d15.224310000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f6a751a73b731cf%3A0x7ed1de82b6fb8264!2sHonduras!5e1!3m2!1sen!2sus!4v1722554848263!5m2!1sen!2sus"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "unMember": true,
+      "capital": "Malabo",
+      "region": "Africa",
+      "area": 28051,
+      "flag": "🇬🇶",
+      "maps": "https://goo.gl/maps/ucWfFd8aW1FbGMva9",
+      "population": 1984468,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French",
+        "por": "Portuguese",
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "XAF": {
+          "name": "Central African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Equatorial Guinea",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2127478.9593230067!2d8.43760005!3d1.1439999999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10643a605fae87a7%3A0xc870a2a22c10de7a!2sEquatorial%20Guinea!5e1!3m2!1sen!2sus!4v1722554856304!5m2!1sen!2sus"
+    },
+    {
+      "name": "Saint Lucia",
+      "unMember": true,
+      "capital": "Castries",
+      "region": "Americas",
+      "area": 616,
+      "flag": "🇱🇨",
+      "maps": "https://goo.gl/maps/4HhJ2jkPdSL9BPRcA",
+      "population": 180488,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "XCD": {
+          "name": "Eastern Caribbean dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Saint Lucia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d129092.24326472403!2d-60.970901850000004!3d13.9128528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c406065f12da31d%3A0x6e7486c4e8399df5!2sSt%20Lucia!5e1!3m2!1sen!2sus!4v1722554864754!5m2!1sen!2sus"
+    },
+    {
+      "name": "French Polynesia",
+      "unMember": false,
+      "capital": "Papeetē",
+      "region": "Oceania",
+      "area": 4167,
+      "flag": "🇵🇫",
+      "maps": "https://goo.gl/maps/xgg6BQTRyeQg4e1m6",
+      "population": 283076,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XPF": {
+          "name": "CFP franc",
+          "symbol": "₣"
+        }
+      },
+      "fullName": "French Polynesia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8115843.039674034!2d-144.5903381!3d-17.54083!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x741875d07c6dd74d%3A0x9bc07a7a09c35711!2sFrench%20Polynesia!5e1!3m2!1sen!2sus!4v1722554872726!5m2!1sen!2sus"
+    },
+    {
+      "name": "Latvia",
+      "unMember": true,
+      "capital": "Riga",
+      "region": "Europe",
+      "area": 64559,
+      "flag": "🇱🇻",
+      "maps": "https://goo.gl/maps/iQpUkH7ghq31ZtXe9",
+      "population": 1835935,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "lav": "Latvian"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Latvia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1162670.221767283!2d24.5440468!3d56.88012875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46e930677b8a9afd%3A0xcfcd68f2fc10!2sLatvia!5e1!3m2!1sen!2sus!4v1722554879796!5m2!1sen!2sus"
+    },
+    {
+      "name": "Palau",
+      "unMember": true,
+      "capital": "Ngerulmud",
+      "region": "Oceania",
+      "area": 459,
+      "flag": "🇵🇼",
+      "maps": "https://goo.gl/maps/MVasQBbUkQP7qQDR9",
+      "population": 17614,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "pau": "Palauan"
+      },
+      "currencies": {
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Palau",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2118322.4657342695!2d133.0442!3d5.439037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x328445b4a2af0399%3A0x12ed1edd39a1ebbb!2sPalau!5e1!3m2!1sen!2sus!4v1722554887845!5m2!1sen!2sus"
+    },
+    {
+      "name": "Guadeloupe",
+      "unMember": false,
+      "capital": "Basse-Terre",
+      "region": "Americas",
+      "area": 1628,
+      "flag": "🇬🇵",
+      "maps": "https://goo.gl/maps/Dy9R2EufJtoWm8UN9",
+      "population": 372453,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Guadeloupe",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255491.62920965865!2d-61.39705!3d16.14962965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c0e755a77287d51%3A0xecbe3e37b74a07ab!2sGuadeloupe!5e1!3m2!1sen!2sus!4v1722554895622!5m2!1sen!2sus"
+    },
+    {
+      "name": "Philippines",
+      "unMember": true,
+      "capital": "Manila",
+      "region": "Asia",
+      "area": 342353,
+      "flag": "🇵🇭",
+      "maps": "https://goo.gl/maps/k8T2fb5VMUfsWFX6A",
+      "population": 117724472,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "eng": "English",
+        "fil": "Filipino"
+      },
+      "currencies": {
+        "PHP": {
+          "name": "Philippine peso",
+          "symbol": "₱"
+        }
+      },
+      "fullName": "Republic of the Philippines",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4167415.122113472!2d122.62175425!3d11.69783515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x324053215f87de63%3A0x784790ef7a29da57!2sPhilippines!5e1!3m2!1sen!2sus!4v1722554903142!5m2!1sen!2sus"
+    },
+    {
+      "name": "Gibraltar",
+      "unMember": false,
+      "capital": "Gibraltar",
+      "region": "Europe",
+      "area": 6,
+      "flag": "🇬🇮",
+      "maps": "https://goo.gl/maps/CEoHAs1t6byCBhHFA",
+      "population": 40867,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "GIP": {
+          "name": "Gibraltar pound",
+          "symbol": "£"
+        }
+      },
+      "fullName": "Gibraltar",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13427.173666628296!2d-5.3533!3d36.129509250000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0cbf762714be35%3A0x384e25263600870f!2sGibraltar!5e1!3m2!1sen!2sus!4v1722554910882!5m2!1sen!2sus"
+    },
+    {
+      "name": "Denmark",
+      "unMember": true,
+      "capital": "Copenhagen",
+      "region": "Europe",
+      "area": 43094,
+      "flag": "🇩🇰",
+      "maps": "https://goo.gl/maps/UddGPN7hAyrtpFiT6",
+      "population": 6023520,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "dan": "Danish"
+      },
+      "currencies": {
+        "DKK": {
+          "name": "Danish krone",
+          "symbol": "kr"
+        }
+      },
+      "fullName": "Kingdom of Denmark",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1182814.6776296583!2d11.54250005!3d56.23008005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x464b27b6ee945ffb%3A0x528743d0c3e092cd!2sDenmark!5e1!3m2!1sen!2sus!4v1722554918823!5m2!1sen!2sus"
+    },
+    {
+      "name": "Cameroon",
+      "unMember": true,
+      "capital": "Yaoundé",
+      "region": "Africa",
+      "area": 475442,
+      "flag": "🇨🇲",
+      "maps": "https://goo.gl/maps/JqiipHgFboG3rBJh9",
+      "population": 30640817,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "fra": "French"
+      },
+      "currencies": {
+        "XAF": {
+          "name": "Central African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Cameroon",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4220650.355121662!2d12.294004100000002!3d7.369617500000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10613753703e0f21%3A0x2b03c44599829b53!2sCameroon!5e1!3m2!1sen!2sus!4v1722554927382!5m2!1sen!2sus"
+    },
+    {
+      "name": "Guinea",
+      "unMember": true,
+      "capital": "Conakry",
+      "region": "Africa",
+      "area": 245857,
+      "flag": "🇬🇳",
+      "maps": "https://goo.gl/maps/8J5oM5sA4Ayr1ZYGA",
+      "population": 15441992,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "GNF": {
+          "name": "Guinean franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Guinea",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2096006.8663005147!2d-11.459926500000002!3d9.93288535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xf01b321bcce953f%3A0xe8737bcbd75a2df6!2sGuinea!5e1!3m2!1sen!2sus!4v1722554936283!5m2!1sen!2sus"
+    },
+    {
+      "name": "Bahrain",
+      "unMember": true,
+      "capital": "Manama",
+      "region": "Asia",
+      "area": 765,
+      "flag": "🇧🇭",
+      "maps": "https://goo.gl/maps/5Zue99Zc6vFBHxzJ7",
+      "population": 1675572,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "BHD": {
+          "name": "Bahraini dinar",
+          "symbol": ".د.ب"
+        }
+      },
+      "fullName": "Kingdom of Bahrain",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d239188.37454773588!2d50.5875762!3d25.94095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e48524e6a47a211%3A0x2e9450e2dbda1046!2sBahrain!5e1!3m2!1sen!2sus!4v1722554943803!5m2!1sen!2sus"
+    },
+    {
+      "name": "Suriname",
+      "unMember": true,
+      "capital": "Paramaribo",
+      "region": "Americas",
+      "area": 163820,
+      "flag": "🇸🇷",
+      "maps": "https://goo.gl/maps/iy7TuQLSi4qgoBoG7",
+      "population": 645256,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "nld": "Dutch"
+      },
+      "currencies": {
+        "SRD": {
+          "name": "Surinamese dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Suriname",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2122762.4187528966!2d-56.006827349999995!3d3.9834529499999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8d0836d5d9d3d551%3A0x1037e1c0712936b2!2sSuriname!5e1!3m2!1sen!2sus!4v1722554951612!5m2!1sen!2sus"
+    },
+    {
+      "name": "Congo",
+      "unMember": true,
+      "capital": "Kinshasa",
+      "region": "Africa",
+      "area": 2344858,
+      "flag": "🇨🇩",
+      "maps": "https://goo.gl/maps/KfhNVn6VqdZXWu8n9",
+      "population": 116452162,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French",
+        "kon": "Kikongo",
+        "lin": "Lingala",
+        "lua": "Tshiluba",
+        "swa": "Swahili"
+      },
+      "currencies": {
+        "CDF": {
+          "name": "Congolese franc",
+          "symbol": "FC"
+        }
+      },
+      "fullName": "Democratic Republic of the Congo",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8490529.787084518!2d21.730006000000003!3d-4.033516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1979facf9a7546bd%3A0x4c63e5eac93f141!2sDemocratic%20Republic%20of%20the%20Congo!5e1!3m2!1sen!2sus!4v1722554960205!5m2!1sen!2sus"
+    },
+    {
+      "name": "Somalia",
+      "unMember": true,
+      "capital": "Mogadishu",
+      "region": "Africa",
+      "area": 637657,
+      "flag": "🇸🇴",
+      "maps": "https://goo.gl/maps/8of8q7D1a8p7R6Fc9",
+      "population": 20305907,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "som": "Somali"
+      },
+      "currencies": {
+        "SOS": {
+          "name": "Somali shilling",
+          "symbol": "Sh"
+        }
+      },
+      "fullName": "Federal Republic of Somalia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4237972.49763629!2d46.3040865!3d5.2471000000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x181d2ea7ecd15b83%3A0x9e393ace5ce9e5be!2sSomalia!5e1!3m2!1sen!2sus!4v1722554968453!5m2!1sen!2sus"
+    },
+    {
+      "name": "Czechia",
+      "unMember": true,
+      "capital": "Prague",
+      "region": "Europe",
+      "area": 78865,
+      "flag": "🇨🇿",
+      "maps": "https://goo.gl/maps/47dmgeXMZyhDHyQW8",
+      "population": 10527780,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "ces": "Czech",
+        "slk": "Slovak"
+      },
+      "currencies": {
+        "CZK": {
+          "name": "Czech koruna",
+          "symbol": "Kč"
+        }
+      },
+      "fullName": "Czech Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1373364.6625036618!2d15.47491255!3d49.80376329999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b948fd7dd8243%3A0xf8661c75d3db586f!2sCzechia!5e1!3m2!1sen!2sus!4v1722554977152!5m2!1sen!2sus"
+    },
+    {
+      "name": "New Caledonia",
+      "unMember": false,
+      "capital": "Nouméa",
+      "region": "Oceania",
+      "area": 18575,
+      "flag": "🇳🇨",
+      "maps": "https://goo.gl/maps/cBhtCeMdob4U7FRU9",
+      "population": 297892,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XPF": {
+          "name": "CFP franc",
+          "symbol": "₣"
+        }
+      },
+      "fullName": "New Caledonia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1983812.9349032638!2d166.18601514999997!3d-21.206088049999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6c27e2693f1a32cb%3A0xf6d0f68fd5937aec!2sNew%20Caledonia!5e1!3m2!1sen!2sus!4v1722554985437!5m2!1sen!2sus"
+    },
+    {
+      "name": "Vanuatu",
+      "unMember": true,
+      "capital": "Port Vila",
+      "region": "Oceania",
+      "area": 12189,
+      "flag": "🇻🇺",
+      "maps": "https://goo.gl/maps/hwAjehcT7VfvP5zJ8",
+      "population": 342564,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "bis": "Bislama",
+        "eng": "English",
+        "fra": "French"
+      },
+      "currencies": {
+        "VUV": {
+          "name": "Vanuatu vatu",
+          "symbol": "Vt"
+        }
+      },
+      "fullName": "Republic of Vanuatu",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2038465.2397195718!2d168.28033440000002!3d-16.670761099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6e89605ec8926013%3A0x348339cfbed0266a!2sVanuatu!5e1!3m2!1sen!2sus!4v1722554993748!5m2!1sen!2sus"
+    },
+    {
+      "name": "Togo",
+      "unMember": true,
+      "capital": "Lomé",
+      "region": "Africa",
+      "area": 56785,
+      "flag": "🇹🇬",
+      "maps": "https://goo.gl/maps/jzAa9feXuXPrKVb89",
+      "population": 9930918,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XOF": {
+          "name": "West African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Togolese Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2103919.9333517943!2d0.83243265!3d8.6104085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1023e1c113185419%3A0xfaae5b301ad19360!2sTogo!5e1!3m2!1sen!2sus!4v1722555001824!5m2!1sen!2sus"
+    },
+    {
+      "name": "Kenya",
+      "unMember": true,
+      "capital": "Nairobi",
+      "region": "Africa",
+      "area": 580367,
+      "flag": "🇰🇪",
+      "maps": "https://goo.gl/maps/Ni9M7wcCxf8bJHLX8",
+      "population": 58636412,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "swa": "Swahili"
+      },
+      "currencies": {
+        "KES": {
+          "name": "Kenyan shilling",
+          "symbol": "Sh"
+        }
+      },
+      "fullName": "Republic of Kenya",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4255790.723656355!2d37.90838299999999!3d0.15456044999999977!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182780d08350900f%3A0x403b0eb0a1976dd9!2sKenya!5e1!3m2!1sen!2sus!4v1722555008864!5m2!1sen!2sus"
+    },
+    {
+      "name": "Niue",
+      "unMember": false,
+      "capital": "Alofi",
+      "region": "Oceania",
+      "area": 260,
+      "flag": "🇳🇺",
+      "maps": "https://goo.gl/maps/xFgdzs3E55Rk1y8P9",
+      "population": 1822,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "niu": "Niuean"
+      },
+      "currencies": {
+        "NZD": {
+          "name": "New Zealand dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Niue",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62853.65401469375!2d-169.86220469999998!3d-19.0540959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x719d252a376eb73b%3A0x914278347bdc8b18!2sNiue!5e1!3m2!1sen!2sus!4v1722555017217!5m2!1sen!2sus"
+    },
+    {
+      "name": "Rwanda",
+      "unMember": true,
+      "capital": "Kigali",
+      "region": "Africa",
+      "area": 26338,
+      "flag": "🇷🇼",
+      "maps": "https://goo.gl/maps/j5xb5r7CLqjYbyP86",
+      "population": 14889693,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "fra": "French",
+        "kin": "Kinyarwanda"
+      },
+      "currencies": {
+        "RWF": {
+          "name": "Rwandan franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Rwanda",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d531669.7107492869!2d29.88043595!3d-1.9436567500000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19c29654e73840e3%3A0x7490b026cbcca103!2sRwanda!5e1!3m2!1sen!2sus!4v1722555024274!5m2!1sen!2sus"
+    },
+    {
+      "name": "Estonia",
+      "unMember": true,
+      "capital": "Tallinn",
+      "region": "Europe",
+      "area": 45227,
+      "flag": "🇪🇪",
+      "maps": "https://goo.gl/maps/6SsynwGUodL1sDvq8",
+      "population": 1331062,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "est": "Estonian"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Estonia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1106418.9522608607!2d24.93206285!3d58.6706064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4692949c82a04bfd%3A0x40ea9fba4fb425c3!2sEstonia!5e1!3m2!1sen!2sus!4v1722555031958!5m2!1sen!2sus"
+    },
+    {
+      "name": "Romania",
+      "unMember": true,
+      "capital": "Bucharest",
+      "region": "Europe",
+      "area": 238391,
+      "flag": "🇷🇴",
+      "maps": "https://goo.gl/maps/845hAgCf1mDkN3vr7",
+      "population": 18800605,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "ron": "Romanian"
+      },
+      "currencies": {
+        "RON": {
+          "name": "Romanian leu",
+          "symbol": "lei"
+        }
+      },
+      "fullName": "Romania",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1479700.9073091361!2d25.020108399999998!3d45.9425072!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b1ff26958976c3%3A0x84ef4f92a804b194!2sRomania!5e1!3m2!1sen!2sus!4v1722555039850!5m2!1sen!2sus"
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "unMember": true,
+      "capital": "Port of Spain",
+      "region": "Americas",
+      "area": 5130,
+      "flag": "🇹🇹",
+      "maps": "https://goo.gl/maps/NrRfDEWoG8FGZqWY7",
+      "population": 1513268,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "TTD": {
+          "name": "Trinidad and Tobago dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Trinidad and Tobago",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d522731.8927923765!2d-61.211699999999986!3d10.69670005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c3607976350b6c5%3A0xff082855c639f127!2sTrinidad%20and%20Tobago!5e1!3m2!1sen!2sus!4v1722555048106!5m2!1sen!2sus"
+    },
+    {
+      "name": "Guyana",
+      "unMember": true,
+      "capital": "Georgetown",
+      "region": "Americas",
+      "area": 214969,
+      "flag": "🇬🇾",
+      "maps": "https://goo.gl/maps/DFsme2xEeugUAsCx5",
+      "population": 840890,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "GYD": {
+          "name": "Guyanese dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Co-operative Republic of Guyana",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2119980.272609179!2d-58.94297094999999!3d4.9458024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8dafefaf60d8c2b3%3A0x48e38867b6e54440!2sGuyana!5e1!3m2!1sen!2sus!4v1722555056105!5m2!1sen!2sus"
+    },
+    {
+      "name": "Timor-Leste",
+      "unMember": true,
+      "capital": "Dili",
+      "region": "Asia",
+      "area": 14874,
+      "flag": "🇹🇱",
+      "maps": "https://goo.gl/maps/sFqBC9zjgUXPR1iTA",
+      "population": 1436923,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "por": "Portuguese",
+        "tet": "Tetum"
+      },
+      "currencies": {
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Democratic Republic of Timor-Leste",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1051457.35715695!2d125.72905!3d-8.78935005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2cfde50986e4a129%3A0x3e5c68387e85b3c!2sTimor-Leste!5e1!3m2!1sen!2sus!4v1722555064307!5m2!1sen!2sus"
+    },
+    {
+      "name": "Vietnam",
+      "unMember": true,
+      "capital": "Hanoi",
+      "region": "Asia",
+      "area": 331212,
+      "flag": "🇻🇳",
+      "maps": "https://goo.gl/maps/PCpVt9WzdJ9A9nEZ9",
+      "population": 102177431,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "vie": "Vietnamese"
+      },
+      "currencies": {
+        "VND": {
+          "name": "Vietnamese đồng",
+          "symbol": "₫"
+        }
+      },
+      "fullName": "Socialist Republic of Vietnam",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4095136.1457361844!2d105.91025889999999!3d15.793925249999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31157a4d736a1e5f%3A0xb03bb0c9e2fe62be!2sVietnam!5e1!3m2!1sen!2sus!4v1722555072788!5m2!1sen!2sus"
+    },
+    {
+      "name": "Uruguay",
+      "unMember": true,
+      "capital": "Montevideo",
+      "region": "Americas",
+      "area": 181034,
+      "flag": "🇺🇾",
+      "maps": "https://goo.gl/maps/tiQ9Baekb1jQtDSD9",
+      "population": 3382537,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "UYU": {
+          "name": "Uruguayan peso",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Oriental Republic of Uruguay",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1792246.613895947!2d-55.78464465!3d-32.6205075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9575073afb5fde09%3A0x4a5596616016524a!2sUruguay!5e1!3m2!1sen!2sus!4v1722555079920!5m2!1sen!2sus"
+    },
+    {
+      "name": "Vatican City",
+      "unMember": false,
+      "capital": "Vatican City",
+      "region": "Europe",
+      "area": 0.44,
+      "flag": "🇻🇦",
+      "maps": "https://goo.gl/maps/DTKvw5Bd1QZaDZmE8",
+      "population": 506,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "ita": "Italian",
+        "lat": "Latin"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Vatican City State",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3093.219289946724!2d12.4520567!3d41.903812900000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1325890a57d42d3d%3A0x94f9ab23a7eb0!2s00120%20Vatican%20City!5e1!3m2!1sen!2sus!4v1722555087934!5m2!1sen!2sus"
+    },
+    {
+      "name": "Hong Kong",
+      "unMember": false,
+      "capital": "City of Victoria",
+      "region": "Asia",
+      "area": 1104,
+      "flag": "🇭🇰",
+      "maps": "https://goo.gl/maps/1sEnNmT47ffrC8MU8",
+      "population": 7378602,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "eng": "English",
+        "zho": "Chinese"
+      },
+      "currencies": {
+        "HKD": {
+          "name": "Hong Kong dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Hong Kong Special Administrative Region of the People's Republic of China",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d123000.79856681776!2d114.1394!3d22.352724249999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403e2eda332980f%3A0xf08ab3badbeac97c!2sHong%20Kong!5e1!3m2!1sen!2sus!4v1722555095748!5m2!1sen!2sus"
+    },
+    {
+      "name": "Austria",
+      "unMember": true,
+      "capital": "Vienna",
+      "region": "Europe",
+      "area": 83871,
+      "flag": "🇦🇹",
+      "maps": "https://goo.gl/maps/pCWpWQhznHyRzQcu9",
+      "population": 9107266,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "de": "German"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Austria",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1432202.3262827066!2d13.34573385!3d47.69647194999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476d079b259d2a7f%3A0x1012d47bdde4c1af!2sAustria!5e1!3m2!1sen!2sus!4v1722555103665!5m2!1sen!2sus"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "unMember": true,
+      "capital": "Saint John's",
+      "region": "Americas",
+      "area": 442,
+      "flag": "🇦🇬",
+      "maps": "https://goo.gl/maps/fnye4wGJ1RzC9jpX9",
+      "population": 94626,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "XCD": {
+          "name": "Eastern Caribbean dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Antigua and Barbuda",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253919.0308805809!2d-62.01020005!3d17.3258973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c0d6eb96db8d1c1%3A0x276a3788e18b7994!2sAntigua%20and%20Barbuda!5e1!3m2!1sen!2sus!4v1722555112046!5m2!1sen!2sus"
+    },
+    {
+      "name": "Turkmenistan",
+      "unMember": true,
+      "capital": "Ashgabat",
+      "region": "Asia",
+      "area": 488100,
+      "flag": "🇹🇲",
+      "maps": "https://goo.gl/maps/cgfUcaQHSWKuqeKk9",
+      "population": 7736632,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "rus": "Russian",
+        "tuk": "Turkmen"
+      },
+      "currencies": {
+        "TMT": {
+          "name": "Turkmenistan manat",
+          "symbol": "m"
+        }
+      },
+      "fullName": "Turkmenistan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3309087.605769086!2d59.512126549999984!3d38.96351085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f65cb5574bc6ccb%3A0x7edd826b4169a491!2sTurkmenistan!5e1!3m2!1sen!2sus!4v1722555120923!5m2!1sen!2sus"
+    },
+    {
+      "name": "Mozambique",
+      "unMember": true,
+      "capital": "Maputo",
+      "region": "Africa",
+      "area": 801590,
+      "flag": "🇲🇿",
+      "maps": "https://goo.gl/maps/xCLcY9fzU6x4Pueu5",
+      "population": 36639850,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "por": "Portuguese"
+      },
+      "currencies": {
+        "MZN": {
+          "name": "Mozambican metical",
+          "symbol": "MT"
+        }
+      },
+      "fullName": "Republic of Mozambique",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8065280.300895446!2d35.80602505!3d-18.63704645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18d4aceae6fd4ac5%3A0x12bbbfb9ae16a115!2sMozambique!5e1!3m2!1sen!2sus!4v1722555128404!5m2!1sen!2sus"
+    },
+    {
+      "name": "Panama",
+      "unMember": true,
+      "capital": "Panama City",
+      "region": "Americas",
+      "area": 75417,
+      "flag": "🇵🇦",
+      "maps": "https://goo.gl/maps/sEN7sKqeawa5oPNLA",
+      "population": 4625718,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "PAB": {
+          "name": "Panamanian balboa",
+          "symbol": "B/."
+        },
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Panama",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2105196.4941235217!2d-80.1055346!3d8.37770005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa61583c8be2be3%3A0x79eee04d1fa59bcf!2sPanama!5e1!3m2!1sen!2sus!4v1722555136563!5m2!1sen!2sus"
+    },
+    {
+      "name": "Micronesia",
+      "unMember": true,
+      "capital": "Palikir",
+      "region": "Oceania",
+      "area": 702,
+      "flag": "🇫🇲",
+      "maps": "https://goo.gl/maps/LLcnofC5LxZsJXTo8",
+      "population": 114182,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Federated States of Micronesia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8476373.721962977!2d150.22018435!3d5.21544735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x65d9b5c5ac58c813%3A0x547a8dcdfaa46525!2sMicronesia!5e1!3m2!1sen!2sus!4v1722555145131!5m2!1sen!2sus"
+    },
+    {
+      "name": "Ireland",
+      "unMember": true,
+      "capital": "Dublin",
+      "region": "Europe",
+      "area": 70273,
+      "flag": "🇮🇪",
+      "maps": "https://goo.gl/maps/hxd1BKxgpchStzQC6",
+      "population": 5356950,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "eng": "English",
+        "gle": "Irish"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Ireland",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1269203.6507615387!2d-8.2177501!3d53.383399999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4859bae45c4027fb%3A0xcf7c1234cedbf408!2sIreland!5e1!3m2!1sen!2sus!4v1722555152742!5m2!1sen!2sus"
+    },
+    {
+      "name": "Curaçao",
+      "unMember": false,
+      "capital": "Willemstad",
+      "region": "Americas",
+      "area": 444,
+      "flag": "🇨🇼",
+      "maps": "https://goo.gl/maps/9D3hTeA3qKaRT7S16",
+      "population": 185440,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English",
+        "nld": "Dutch",
+        "pap": "Papiamento"
+      },
+      "currencies": {
+        "ANG": {
+          "name": "Netherlands Antillean guilder",
+          "symbol": "ƒ"
+        }
+      },
+      "fullName": "Country of Curaçao",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d259989.92651408166!2d-68.93586570000001!3d12.190682899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e849dbe62c7fdc7%3A0xfc7f9228dbc64723!2zQ3VyYcOnYW8!5e1!3m2!1sen!2sus!4v1722555161237!5m2!1sen!2sus"
+    },
+    {
+      "name": "French Guiana",
+      "unMember": false,
+      "capital": "Cayenne",
+      "region": "Americas",
+      "area": 83534,
+      "flag": "🇬🇫",
+      "maps": "https://goo.gl/maps/NJawFwMzG7YtCrVP7",
+      "population": 318872,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Guiana",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1061317.0872194453!2d-53.11317515!3d4.032854599999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8d12155785f7d753%3A0xde27f7e90f0af446!2sFrench%20Guiana!5e1!3m2!1sen!2sus!4v1722555168412!5m2!1sen!2sus"
+    },
+    {
+      "name": "Norway",
+      "unMember": true,
+      "capital": "Oslo",
+      "region": "Europe",
+      "area": 323802,
+      "flag": "🇳🇴",
+      "maps": "https://goo.gl/maps/htWRrphA7vNgQNdSA",
+      "population": 5652989,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "nno": "Norwegian Nynorsk",
+        "nob": "Norwegian Bokmål",
+        "smi": "Sami"
+      },
+      "currencies": {
+        "NOK": {
+          "name": "Norwegian krone",
+          "symbol": "kr"
+        }
+      },
+      "fullName": "Kingdom of Norway",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656464.2281215605!2d17.70994995!3d64.55875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x461268458f4de5bf%3A0xa1b03b9db864d02b!2sNorway!5e1!3m2!1sen!2sus!4v1722555176303!5m2!1sen!2sus"
+    },
+    {
+      "name": "Central African Republic",
+      "unMember": true,
+      "capital": "Bangui",
+      "region": "Africa",
+      "area": 622984,
+      "flag": "🇨🇫",
+      "maps": "https://goo.gl/maps/51V8dsi2rGYC9n3c9",
+      "population": 5698984,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French",
+        "sag": "Sango"
+      },
+      "currencies": {
+        "XAF": {
+          "name": "Central African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Central African Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4227426.656221224!2d20.936701499999998!3d6.6205049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10b8e9538d86a2b7%3A0xb89bc6025a5c8024!2sCentral%20African%20Republic!5e1!3m2!1sen!2sus!4v1722555184723!5m2!1sen!2sus"
+    },
+    {
+      "name": "Burkina Faso",
+      "unMember": true,
+      "capital": "Ouagadougou",
+      "region": "Africa",
+      "area": 272967,
+      "flag": "🇧🇫",
+      "maps": "https://goo.gl/maps/rKRmpcMbFher2ozb7",
+      "population": 24601700,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XOF": {
+          "name": "West African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Burkina Faso",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2079474.727778236!2d-1.554441!3d12.2472557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xe2dca26d5a6709b%3A0x27930aed46836dab!2sBurkina%20Faso!5e1!3m2!1sen!2sus!4v1722555193716!5m2!1sen!2sus"
+    },
+    {
+      "name": "Eritrea",
+      "unMember": true,
+      "capital": "Asmara",
+      "region": "Africa",
+      "area": 117600,
+      "flag": "🇪🇷",
+      "maps": "https://goo.gl/maps/HRyqUpnPwwG6jY5j6",
+      "population": 3682669,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "eng": "English",
+        "tir": "Tigrinya"
+      },
+      "currencies": {
+        "ERN": {
+          "name": "Eritrean nakfa",
+          "symbol": "Nfk"
+        }
+      },
+      "fullName": "State of Eritrea",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2053582.598057251!2d39.832274!3d15.187568349999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x166d5a3f9dba8565%3A0x17c208f02f120efa!2sEritrea!5e1!3m2!1sen!2sus!4v1722555201103!5m2!1sen!2sus"
+    },
+    {
+      "name": "Tanzania",
+      "unMember": true,
+      "capital": "Dodoma",
+      "region": "Africa",
+      "area": 945087,
+      "flag": "🇹🇿",
+      "maps": "https://goo.gl/maps/NWYMqZYXte4zGZ2Q8",
+      "population": 72563780,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English",
+        "swa": "Swahili"
+      },
+      "currencies": {
+        "TZS": {
+          "name": "Tanzanian shilling",
+          "symbol": "Sh"
+        }
+      },
+      "fullName": "United Republic of Tanzania",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4229508.203553525!2d34.9899!3d-6.3728251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x184b51314869a111%3A0x885a17314bc1c430!2sTanzania!5e1!3m2!1sen!2sus!4v1722555208920!5m2!1sen!2sus"
+    },
+    {
+      "name": "South Korea",
+      "unMember": true,
+      "capital": "Seoul",
+      "region": "Asia",
+      "area": 100210,
+      "flag": "🇰🇷",
+      "maps": "https://goo.gl/maps/7ecjaJXefjAQhxjGA",
+      "population": 51600388,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "kor": "Korean"
+      },
+      "currencies": {
+        "KRW": {
+          "name": "South Korean won",
+          "symbol": "₩"
+        }
+      },
+      "fullName": "Republic of Korea",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1725451.2673190392!2d127.8733!3d35.819050000000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356455ebcb11ba9b%3A0x91249b00ba88db4b!2sSouth%20Korea!5e1!3m2!1sen!2sus!4v1722555216864!5m2!1sen!2sus"
+    },
+    {
+      "name": "Jordan",
+      "unMember": true,
+      "capital": "Amman",
+      "region": "Asia",
+      "area": 89342,
+      "flag": "🇯🇴",
+      "maps": "https://goo.gl/maps/ko1dzSDKg8Gsi9A98",
+      "population": 11589532,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "JOD": {
+          "name": "Jordanian dinar",
+          "symbol": "د.ا"
+        }
+      },
+      "fullName": "Hashemite Kingdom of Jordan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1818593.580752941!2d37.12262705!3d31.27988555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15006f476664de99%3A0x8d285b0751264e99!2sJordan!5e1!3m2!1sen!2sus!4v1722555224859!5m2!1sen!2sus"
+    },
+    {
+      "name": "Mauritania",
+      "unMember": true,
+      "capital": "Nouakchott",
+      "region": "Africa",
+      "area": 1030700,
+      "flag": "🇲🇷",
+      "maps": "https://goo.gl/maps/im2MmQ5jFjzxWBks5",
+      "population": 5461319,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "MRU": {
+          "name": "Mauritanian ouguiya",
+          "symbol": "UM"
+        }
+      },
+      "fullName": "Islamic Republic of Mauritania",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972642.5277339523!2d-10.9510312!3d21.0185823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xe80b8c314b3394f%3A0x83220bebd6be534e!2sMauritania!5e1!3m2!1sen!2sus!4v1722555233077!5m2!1sen!2sus"
+    },
+    {
+      "name": "Lithuania",
+      "unMember": true,
+      "capital": "Vilnius",
+      "region": "Europe",
+      "area": 65300,
+      "flag": "🇱🇹",
+      "maps": "https://goo.gl/maps/dd1s9rrLjrK2G8yY6",
+      "population": 2797338,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "lit": "Lithuanian"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Lithuania",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1215228.133516531!2d23.8832615!3d55.17360065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46dd94140f33be13%3A0xf30a54d3a55dbab9!2sLithuania!5e1!3m2!1sen!2sus!4v1722555240856!5m2!1sen!2sus"
+    },
+    {
+      "name": "Slovakia",
+      "unMember": true,
+      "capital": "Bratislava",
+      "region": "Europe",
+      "area": 49037,
+      "flag": "🇸🇰",
+      "maps": "https://goo.gl/maps/uNSH2wW4bLoZVYJj7",
+      "population": 5451342,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "slk": "Slovak"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Slovak Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1405187.21944697!2d19.69943995!3d48.672482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471460b9ae7cc67f%3A0xcd6b6167b1723a7d!2sSlovakia!5e1!3m2!1sen!2sus!4v1722555250388!5m2!1sen!2sus"
+    },
+    {
+      "name": "Angola",
+      "unMember": true,
+      "capital": "Luanda",
+      "region": "Africa",
+      "area": 1246700,
+      "flag": "🇦🇴",
+      "maps": "https://goo.gl/maps/q42Qbf1BmQL3fuZg9",
+      "population": 40215180,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "por": "Portuguese"
+      },
+      "currencies": {
+        "AOA": {
+          "name": "Angolan kwanza",
+          "symbol": "Kz"
+        }
+      },
+      "fullName": "Republic of Angola",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4174558.9481847896!2d17.7787927!3d-11.2135836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a51f24ecaad8b27%3A0x590a289d0d4a4e3d!2sAngola!5e1!3m2!1sen!2sus!4v1722555259352!5m2!1sen!2sus"
+    },
+    {
+      "name": "Kazakhstan",
+      "unMember": true,
+      "capital": "Nur-Sultan",
+      "region": "Asia",
+      "area": 2724900,
+      "flag": "🇰🇿",
+      "maps": "https://goo.gl/maps/8VohJGu7ShuzZYyeA",
+      "population": 21083626,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "kaz": "Kazakh",
+        "rus": "Russian"
+      },
+      "currencies": {
+        "KZT": {
+          "name": "Kazakhstani tenge",
+          "symbol": "₸"
+        }
+      },
+      "fullName": "Republic of Kazakhstan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5694741.119770079!2d66.90431145!3d48.00579020000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38a91007ecfca947%3A0x5f7b842fe4b30e1b!2sKazakhstan!5e1!3m2!1sen!2sus!4v1722555266715!5m2!1sen!2sus"
+    },
+    {
+      "name": "Moldova",
+      "unMember": true,
+      "capital": "Chișinău",
+      "region": "Europe",
+      "area": 33846,
+      "flag": "🇲🇩",
+      "maps": "https://goo.gl/maps/JjmyUuULujnDeFPf7",
+      "population": 2961253,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "ron": "Romanian"
+      },
+      "currencies": {
+        "MDL": {
+          "name": "Moldovan leu",
+          "symbol": "L"
+        }
+      },
+      "fullName": "Republic of Moldova",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1451791.0300578056!2d28.39007175!3d46.97920975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97c3628b769a1%3A0x258119acdf53accb!2sMoldova!5e1!3m2!1sen!2sus!4v1722555275293!5m2!1sen!2sus"
+    },
+    {
+      "name": "Mali",
+      "unMember": true,
+      "capital": "Bamako",
+      "region": "Africa",
+      "area": 1240192,
+      "flag": "🇲🇱",
+      "maps": "https://goo.gl/maps/u9mYJkCB19wyuzh27",
+      "population": 25932275,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French"
+      },
+      "currencies": {
+        "XOF": {
+          "name": "West African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Mali",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4057168.2516104914!2d-3.9864810500000005!3d17.574447499999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xe143e881b1073cf%3A0xbb3a5be2a0bdcf80!2sMali!5e1!3m2!1sen!2sus!4v1722555283000!5m2!1sen!2sus"
+    },
+    {
+      "name": "Armenia",
+      "unMember": true,
+      "capital": "Yerevan",
+      "region": "Asia",
+      "area": 29743,
+      "flag": "🇦🇲",
+      "maps": "https://goo.gl/maps/azWUtK9bUQYEyccbA",
+      "population": 2930915,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "hye": "Armenian"
+      },
+      "currencies": {
+        "AMD": {
+          "name": "Armenian dram",
+          "symbol": "֏"
+        }
+      },
+      "fullName": "Republic of Armenia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d814189.7327134414!2d45.04080315!3d40.07069419999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40155684e773bac7%3A0xd0b4757aeb822d23!2sArmenia!5e1!3m2!1sen!2sus!4v1722555290580!5m2!1sen!2sus"
+    },
+    {
+      "name": "Samoa",
+      "unMember": true,
+      "capital": "Apia",
+      "region": "Oceania",
+      "area": 2842,
+      "flag": "🇼🇸",
+      "maps": "https://goo.gl/maps/CFC9fEFP9cfkYUBF9",
+      "population": 220528,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "smo": "Samoan"
+      },
+      "currencies": {
+        "WST": {
+          "name": "Samoan tālā",
+          "symbol": "T"
+        }
+      },
+      "fullName": "Independent State of Samoa",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d516726.4279370553!2d-172.1029365!3d-13.75182305!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71a513a364ec1003%3A0xa6870c9674617872!2sSamoa!5e1!3m2!1sen!2sus!4v1722555298727!5m2!1sen!2sus"
+    },
+    {
+      "name": "Japan",
+      "unMember": true,
+      "capital": "Tokyo",
+      "region": "Asia",
+      "area": 377930,
+      "flag": "🇯🇵",
+      "maps": "https://goo.gl/maps/NGTLSCSrA8bMrvnX9",
+      "population": 122427731,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "jpn": "Japanese"
+      },
+      "currencies": {
+        "JPY": {
+          "name": "Japanese yen",
+          "symbol": "¥"
+        }
+      },
+      "fullName": "Japan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7097697.4532568455!2d137.15386460000002!3d33.5001886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34674e0fd77f192f%3A0xf54275d47c665244!2sJapan!5e1!3m2!1sen!2sus!4v1722555306918!5m2!1sen!2sus"
+    },
+    {
+      "name": "Bolivia",
+      "unMember": true,
+      "capital": "Sucre",
+      "region": "Americas",
+      "area": 1098581,
+      "flag": "🇧🇴",
+      "maps": "https://goo.gl/maps/9DfnyfbxNM2g5U9b9",
+      "population": 12749291,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "aym": "Aymara",
+        "grn": "Guaraní",
+        "que": "Quechua",
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "BOB": {
+          "name": "Bolivian boliviano",
+          "symbol": "Bs."
+        }
+      },
+      "fullName": "Plurinational State of Bolivia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4085089.3639317094!2d-63.549371199999996!3d-16.28348885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915edf8977bba295%3A0x1c9ec2bb0115edbf!2sBolivia!5e1!3m2!1sen!2sus!4v1722555315440!5m2!1sen!2sus"
+    },
+    {
+      "name": "Chile",
+      "unMember": true,
+      "capital": "Santiago",
+      "region": "Americas",
+      "area": 756102,
+      "flag": "🇨🇱",
+      "maps": "https://goo.gl/maps/XboxyNHh2fAjCPNn9",
+      "population": 19945850,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "CLP": {
+          "name": "Chilean peso",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Chile",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13584466.976243565!2d-88.18039999999999!3d-37.06083245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c5410425af2f%3A0x505e1131102b91d!2sChile!5e1!3m2!1sen!2sus!4v1722555324234!5m2!1sen!2sus"
+    },
+    {
+      "name": "United States",
+      "unMember": true,
+      "capital": "Washington, D.C.",
+      "region": "Americas",
+      "area": 9372610,
+      "flag": "🇺🇸",
+      "maps": "https://goo.gl/maps/e8M246zY4BSjkjAv6",
+      "population": 349035494,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "United States of America",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24390703.707269933!2d-119.8093025!3d44.24236485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54eab584e432360b%3A0x1c3bb99243deb742!2sUnited%20States!5e1!3m2!1sen!2sus!4v1722555331712!5m2!1sen!2sus"
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "unMember": true,
+      "capital": "Kingstown",
+      "region": "Americas",
+      "area": 389,
+      "flag": "🇻🇨",
+      "maps": "https://goo.gl/maps/wMbnMqjG37FMnrwf7",
+      "population": 99244,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "XCD": {
+          "name": "Eastern Caribbean dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Saint Vincent and the Grenadines",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d259200.28002455432!2d-61.2834!3d12.971582799999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c40ace29e3935bb%3A0x31fdd3e88dd2a1b1!2sSt%20Vincent%20and%20the%20Grenadines!5e1!3m2!1sen!2sus!4v1722555339712!5m2!1sen!2sus"
+    },
+    {
+      "name": "Bermuda",
+      "unMember": false,
+      "capital": "Hamilton",
+      "region": "Americas",
+      "area": 54,
+      "flag": "🇧🇲",
+      "maps": "https://goo.gl/maps/NLsRGNjTzDghTtAJA",
+      "population": 64459,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "BMD": {
+          "name": "Bermudian dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Bermuda",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56195.38087180852!2d-64.76639995!3d32.31929875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8a2d139e8668b0a5%3A0x3cdffdc72c99b8bc!2sBermuda!5e1!3m2!1sen!2sus!4v1722555347772!5m2!1sen!2sus"
+    },
+    {
+      "name": "Seychelles",
+      "unMember": true,
+      "capital": "Victoria",
+      "region": "Africa",
+      "area": 452,
+      "flag": "🇸🇨",
+      "maps": "https://goo.gl/maps/aqCcy2TKh5TV5MAX8",
+      "population": 134959,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "crs": "Seychellois Creole",
+        "eng": "English",
+        "fra": "French"
+      },
+      "currencies": {
+        "SCR": {
+          "name": "Seychellois rupee",
+          "symbol": "₨"
+        }
+      },
+      "fullName": "Republic of Seychelles",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2111630.2966620396!2d51.188049400000004!3d-7.090389699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x225c21fd70bead3b%3A0x32d3d0a0d349daf7!2sSeychelles!5e1!3m2!1sen!2sus!4v1722555355577!5m2!1sen!2sus"
+    },
+    {
+      "name": "Guatemala",
+      "unMember": true,
+      "capital": "Guatemala City",
+      "region": "Americas",
+      "area": 108889,
+      "flag": "🇬🇹",
+      "maps": "https://goo.gl/maps/JoRAbem4Hxb9FYbVA",
+      "population": 18967978,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "GTQ": {
+          "name": "Guatemalan quetzal",
+          "symbol": "Q"
+        }
+      },
+      "fullName": "Republic of Guatemala",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2048284.9696976373!2d-90.23480004999999!3d15.7228485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8588135036e7506b%3A0x35982b375b84d5bb!2sGuatemala!5e1!3m2!1sen!2sus!4v1722555363486!5m2!1sen!2sus"
+    },
+    {
+      "name": "Ecuador",
+      "unMember": true,
+      "capital": "Quito",
+      "region": "Americas",
+      "area": 276841,
+      "flag": "🇪🇨",
+      "maps": "https://goo.gl/maps/TbX8hUW4gcbRPZiK7",
+      "population": 18444506,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Ecuador",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4254606.781136136!2d-83.89547329999999!3d-1.3603287!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902387dda89a4bd5%3A0x9d76af04119c3702!2sEcuador!5e1!3m2!1sen!2sus!4v1722555371650!5m2!1sen!2sus"
+    },
+    {
+      "name": "Tajikistan",
+      "unMember": true,
+      "capital": "Dushanbe",
+      "region": "Asia",
+      "area": 143100,
+      "flag": "🇹🇯",
+      "maps": "https://goo.gl/maps/8rQgW88jEXijhVb58",
+      "population": 10978598,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "rus": "Russian",
+        "tgk": "Tajik"
+      },
+      "currencies": {
+        "TJS": {
+          "name": "Tajikistani somoni",
+          "symbol": "ЅМ"
+        }
+      },
+      "fullName": "Republic of Tajikistan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1656995.199591904!2d71.2455763!3d38.85842425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38b176737abcb3cd%3A0x25c331844f1988b5!2sTajikistan!5e1!3m2!1sen!2sus!4v1722555380054!5m2!1sen!2sus"
+    },
+    {
+      "name": "Malta",
+      "unMember": true,
+      "capital": "Valletta",
+      "region": "Europe",
+      "area": 316,
+      "flag": "🇲🇹",
+      "maps": "https://goo.gl/maps/skXCqguxDxxEKVk47",
+      "population": 549011,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "eng": "English",
+        "mlt": "Maltese"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Malta",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107682.76956166622!2d14.37835!3d35.93515065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x130e45281d8647c5%3A0xf582d86136be4239!2sMalta!5e1!3m2!1sen!2sus!4v1722555390910!5m2!1sen!2sus"
+    },
+    {
+      "name": "Gambia",
+      "unMember": true,
+      "capital": "Banjul",
+      "region": "Africa",
+      "area": 10689,
+      "flag": "🇬🇲",
+      "maps": "https://goo.gl/maps/bbGBCxxtfD2A9Z4m6",
+      "population": 2884079,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "GMD": {
+          "name": "dalasi",
+          "symbol": "D"
+        }
+      },
+      "fullName": "Republic of the Gambia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1034911.1378106438!2d-15.36889315!3d13.41747895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec29c2965af3807%3A0x9e4a4c406b139d2a!2sThe%20Gambia!5e1!3m2!1sen!2sus!4v1722555398131!5m2!1sen!2sus"
+    },
+    {
+      "name": "Nigeria",
+      "unMember": true,
+      "capital": "Abuja",
+      "region": "Africa",
+      "area": 923768,
+      "flag": "🇳🇬",
+      "maps": "https://goo.gl/maps/LTn417qWwBPFszuV9",
+      "population": 242431832,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "NGN": {
+          "name": "Nigerian naira",
+          "symbol": "₦"
+        }
+      },
+      "fullName": "Federal Republic of Nigeria",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4203015.851977745!2d8.677456999999999!3d9.0338725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0baf7da48d0d%3A0x99a8fe4168c50bc8!2sNigeria!5e1!3m2!1sen!2sus!4v1722555405750!5m2!1sen!2sus"
+    },
+    {
+      "name": "Bahamas",
+      "unMember": true,
+      "capital": "Nassau",
+      "region": "Americas",
+      "area": 13943,
+      "flag": "🇧🇸",
+      "maps": "https://goo.gl/maps/1YzRs1BZrG8p8pmVA",
+      "population": 404628,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "BSD": {
+          "name": "Bahamian dollar",
+          "symbol": "$"
+        },
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Commonwealth of the Bahamas",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1937317.4122323354!2d-75.9667161!3d24.434468600000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d69a3bb2480f3d%3A0x133eb4836ac779e5!2sThe%20Bahamas!5e1!3m2!1sen!2sus!4v1722555414863!5m2!1sen!2sus"
+    },
+    {
+      "name": "Kosovo",
+      "unMember": false,
+      "capital": "Pristina",
+      "region": "Europe",
+      "area": 10908,
+      "flag": "🇽🇰",
+      "maps": "https://goo.gl/maps/CSC4Yc8SWPgburuD9",
+      "population": 1666992,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "sqi": "Albanian",
+        "srp": "Serbian"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Republic of Kosovo",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d391820.3847963115!2d20.902075449999998!3d42.56266295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13537af354bf7df1%3A0xbfffeedfabc31791!2sKosovo!5e1!3m2!1sen!2sus!4v1722555422724!5m2!1sen!2sus"
+    },
+    {
+      "name": "Kuwait",
+      "unMember": true,
+      "capital": "Kuwait City",
+      "region": "Asia",
+      "area": 17818,
+      "flag": "🇰🇼",
+      "maps": "https://goo.gl/maps/aqr3aNQjS1BAvksJ7",
+      "population": 5102773,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic"
+      },
+      "currencies": {
+        "KWD": {
+          "name": "Kuwaiti dinar",
+          "symbol": "د.ك"
+        }
+      },
+      "fullName": "State of Kuwait",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d463855.7704476222!2d47.68021995!3d29.31407275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3fc5363fbeea51a1%3A0x74726bcd92d8edd2!2sKuwait!5e1!3m2!1sen!2sus!4v1722555430815!5m2!1sen!2sus"
+    },
+    {
+      "name": "Maldives",
+      "unMember": true,
+      "capital": "Malé",
+      "region": "Asia",
+      "area": 300,
+      "flag": "🇲🇻",
+      "maps": "https://goo.gl/maps/MNAWGq9vEdbZ9vUV7",
+      "population": 531517,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "div": "Maldivian"
+      },
+      "currencies": {
+        "MVR": {
+          "name": "Maldivian rufiyaa",
+          "symbol": ".ރ"
+        }
+      },
+      "fullName": "Republic of the Maldives",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4249529.869180495!2d73.2403564!3d3.1120982500000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x24b599bfaafb7bbd%3A0x414509e181956289!2sMaldives!5e1!3m2!1sen!2sus!4v1722555438909!5m2!1sen!2sus"
+    },
+    {
+      "name": "South Sudan",
+      "unMember": true,
+      "capital": "Juba",
+      "region": "Africa",
+      "area": 619745,
+      "flag": "🇸🇸",
+      "maps": "https://goo.gl/maps/Zm1AYCXb9HSNF1P27",
+      "population": 12436037,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "SSP": {
+          "name": "South Sudanese pound",
+          "symbol": "£"
+        }
+      },
+      "fullName": "Republic of South Sudan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4215796.386081274!2d29.694923099999997!3d7.8626845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x171930b53d3e3119%3A0xdbf043637eb6bc97!2sSouth%20Sudan!5e1!3m2!1sen!2sus!4v1722555446795!5m2!1sen!2sus"
+    },
+    {
+      "name": "Iran",
+      "unMember": true,
+      "capital": "Tehran",
+      "region": "Asia",
+      "area": 1648195,
+      "flag": "🇮🇷",
+      "maps": "https://goo.gl/maps/dMgEGuacBPGYQnjY7",
+      "population": 93168497,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "fas": "Persian (Farsi)"
+      },
+      "currencies": {
+        "IRR": {
+          "name": "Iranian rial",
+          "symbol": "﷼"
+        }
+      },
+      "fullName": "Islamic Republic of Iran",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7194987.364730695!2d53.68338779999999!3d32.29437795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ef7ec2ec16b1df1%3A0x40b095d39e51face!2sIran!5e1!3m2!1sen!2sus!4v1722555454528!5m2!1sen!2sus"
+    },
+    {
+      "name": "Albania",
+      "unMember": true,
+      "capital": "Tirana",
+      "region": "Europe",
+      "area": 28748,
+      "flag": "🇦🇱",
+      "maps": "https://goo.gl/maps/BzN9cTuj68ZA8SyZ8",
+      "population": 2751025,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "sqi": "Albanian"
+      },
+      "currencies": {
+        "ALL": {
+          "name": "Albanian lek",
+          "symbol": "L"
+        }
+      },
+      "fullName": "Republic of Albania",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d801145.5990026165!2d20.0260748!3d41.1498921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13453bf3bd274c2d%3A0x77ce589d6983bee!2sAlbania!5e1!3m2!1sen!2sus!4v1722555464253!5m2!1sen!2sus"
+    },
+    {
+      "name": "Brazil",
+      "unMember": true,
+      "capital": "Brasília",
+      "region": "Americas",
+      "area": 8515767,
+      "flag": "🇧🇷",
+      "maps": "https://goo.gl/maps/waCKk21HeeqFzkNC9",
+      "population": 213562666,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "por": "Portuguese"
+      },
+      "currencies": {
+        "BRL": {
+          "name": "Brazilian real",
+          "symbol": "R$"
+        }
+      },
+      "fullName": "Federative Republic of Brazil",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16487704.820197664!2d-51.316680000000005!3d-14.40952615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9c59c7ebcc28cf%3A0x295a1506f2293e63!2sBrazil!5e1!3m2!1sen!2sus!4v1722555472184!5m2!1sen!2sus"
+    },
+    {
+      "name": "Serbia",
+      "unMember": true,
+      "capital": "Belgrade",
+      "region": "Europe",
+      "area": 88361,
+      "flag": "🇷🇸",
+      "maps": "https://goo.gl/maps/2Aqof7aV2Naq8YEK8",
+      "population": 6641964,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "srp": "Serbian"
+      },
+      "currencies": {
+        "RSD": {
+          "name": "Serbian dinar",
+          "symbol": "дин."
+        }
+      },
+      "fullName": "Republic of Serbia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1525237.204004595!2d20.9104991!3d44.210778499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47571ddff2898095%3A0x55e50ea3723865d!2sSerbia!5e1!3m2!1sen!2sus!4v1722555481603!5m2!1sen!2sus"
+    },
+    {
+      "name": "Belize",
+      "unMember": true,
+      "capital": "Belmopan",
+      "region": "Americas",
+      "area": 22966,
+      "flag": "🇧🇿",
+      "maps": "https://goo.gl/maps/jdCccpdLodm1uTmo9",
+      "population": 428644,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "bjz": "Belizean Creole",
+        "eng": "English",
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "BZD": {
+          "name": "Belize dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Belize",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1016420.5089979343!2d-88.32014389999999!3d17.190780399999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f5c5b3ec112faf9%3A0xf64a8a4d3f1ee34e!2sBelize!5e1!3m2!1sen!2sus!4v1722555490098!5m2!1sen!2sus"
+    },
+    {
+      "name": "Myanmar",
+      "unMember": true,
+      "capital": "Naypyidaw",
+      "region": "Asia",
+      "area": 676578,
+      "flag": "🇲🇲",
+      "maps": "https://goo.gl/maps/4jrZyJkDERUfHyp26",
+      "population": 55184819,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "mya": "Burmese"
+      },
+      "currencies": {
+        "MMK": {
+          "name": "Burmese kyat",
+          "symbol": "Ks"
+        }
+      },
+      "fullName": "Republic of the Union of Myanmar",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8047896.472474024!2d96.67103985000001!3d18.99981755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x305652a7714e2907%3A0xba7b0ee41c622b11!2sMyanmar%20(Burma)!5e1!3m2!1sen!2sus!4v1722555606099!5m2!1sen!2sus"
+    },
+    {
+      "name": "Bhutan",
+      "unMember": true,
+      "capital": "Thimphu",
+      "region": "Asia",
+      "area": 38394,
+      "flag": "🇧🇹",
+      "maps": "https://goo.gl/maps/VEfXXBftTFLUpNgp8",
+      "population": 802214,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "dzo": "Dzongkha"
+      },
+      "currencies": {
+        "BTN": {
+          "name": "Bhutanese ngultrum",
+          "symbol": "Nu."
+        },
+        "INR": {
+          "name": "Indian rupee",
+          "symbol": "₹"
+        }
+      },
+      "fullName": "Kingdom of Bhutan",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d943951.5622940535!2d90.43537679999999!3d27.47491375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375b92a573c595cf%3A0xbb0cac652836bcda!2sBhutan!5e1!3m2!1sen!2sus!4v1722555613943!5m2!1sen!2sus"
+    },
+    {
+      "name": "Venezuela",
+      "unMember": true,
+      "capital": "Caracas",
+      "region": "Americas",
+      "area": 916445,
+      "flag": "🇻🇪",
+      "maps": "https://goo.gl/maps/KLCwDN8sec7z2kse9",
+      "population": 28633711,
+      "continents": [
+        "South America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "VES": {
+          "name": "Venezuelan bolívar soberano",
+          "symbol": "Bs.S."
+        }
+      },
+      "fullName": "Bolivarian Republic of Venezuela",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4227112.289135576!2d-66.61467055!3d6.65711345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c2853cb36cbd801%3A0xdca0f2587cd54dd3!2sVenezuela!5e1!3m2!1sen!2sus!4v1722555621291!5m2!1sen!2sus"
+    },
+    {
+      "name": "Liberia",
+      "unMember": true,
+      "capital": "Monrovia",
+      "region": "Africa",
+      "area": 111369,
+      "flag": "🇱🇷",
+      "maps": "https://goo.gl/maps/4VsHsc2oeGeRL3wg6",
+      "population": 5853949,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "LRD": {
+          "name": "Liberian dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Liberia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2114596.913919175!2d-9.4524274!3d6.410842999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xf09f803d4a9fcc1%3A0x7fd3286b32d16373!2sLiberia!5e1!3m2!1sen!2sus!4v1722555628997!5m2!1sen!2sus"
+    },
+    {
+      "name": "Jamaica",
+      "unMember": true,
+      "capital": "Kingston",
+      "region": "Americas",
+      "area": 10991,
+      "flag": "🇯🇲",
+      "maps": "https://goo.gl/maps/Z8mQ6jxnRQKFwJy9A",
+      "population": 2833404,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "eng": "English",
+        "jam": "Jamaican Patois"
+      },
+      "currencies": {
+        "JMD": {
+          "name": "Jamaican dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Jamaica",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d505595.54609063454!2d-77.2761154!3d18.11933375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eda2a1bc6cf719d%3A0x59a0d1c0b5120efa!2sJamaica!5e1!3m2!1sen!2sus!4v1722555639937!5m2!1sen!2sus"
+    },
+    {
+      "name": "Poland",
+      "unMember": true,
+      "capital": "Warsaw",
+      "region": "Europe",
+      "area": 312679,
+      "flag": "🇵🇱",
+      "maps": "https://goo.gl/maps/gY9Xw4Sf4415P4949",
+      "population": 37843188,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "pol": "Polish"
+      },
+      "currencies": {
+        "PLN": {
+          "name": "Polish złoty",
+          "symbol": "zł"
+        }
+      },
+      "fullName": "Republic of Poland",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2622841.521127486!2d19.1343692!3d51.95376105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47009964a4640bbb%3A0x97573ca49cc55ea!2sPoland!5e1!3m2!1sen!2sus!4v1722555647273!5m2!1sen!2sus"
+    },
+    {
+      "name": "Brunei",
+      "unMember": true,
+      "capital": "Bandar Seri Begawan",
+      "region": "Asia",
+      "area": 5765,
+      "flag": "🇧🇳",
+      "maps": "https://goo.gl/maps/4jb4CqBXhr8vNh579",
+      "population": 469775,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "msa": "Malay"
+      },
+      "currencies": {
+        "BND": {
+          "name": "Brunei dollar",
+          "symbol": "$"
+        },
+        "SGD": {
+          "name": "Singapore dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Nation of Brunei, Abode of Peace",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d530299.0832814865!2d114.7199359!3d4.550221949999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3218994b04b8b9d1%3A0x5dfe3580dd09dad6!2sBrunei!5e1!3m2!1sen!2sus!4v1722555656071!5m2!1sen!2sus"
+    },
+    {
+      "name": "Comoros",
+      "unMember": true,
+      "capital": "Moroni",
+      "region": "Africa",
+      "area": 1862,
+      "flag": "🇰🇲",
+      "maps": "https://goo.gl/maps/eas4GP28C1GyStnu6",
+      "population": 899010,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "fra": "French",
+        "zdj": "Comorian"
+      },
+      "currencies": {
+        "KMF": {
+          "name": "Comorian franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Union of the Comoros",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d520537.24397527514!2d43.88076775!3d-11.90304615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1898e3036408a48d%3A0xf70a7fbee4dfd4db!2sComoros!5e1!3m2!1sen!2sus!4v1722555662604!5m2!1sen!2sus"
+    },
+    {
+      "name": "Guam",
+      "unMember": false,
+      "capital": "Hagåtña",
+      "region": "Oceania",
+      "area": 549,
+      "flag": "🇬🇺",
+      "maps": "https://goo.gl/maps/Xfnq2i279b18cH3C9",
+      "population": 170185,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "cha": "Chamorro",
+        "eng": "English",
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "USD": {
+          "name": "United States dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Guam",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d258691.83273639635!2d144.7888184!3d13.45081235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x671f76ff930f24ef%3A0x5571ae91c5b3e5a6!2sGuam!5e1!3m2!1sen!2sus!4v1722555670175!5m2!1sen!2sus"
+    },
+    {
+      "name": "Tonga",
+      "unMember": true,
+      "capital": "Nuku'alofa",
+      "region": "Oceania",
+      "area": 747,
+      "flag": "🇹🇴",
+      "maps": "https://goo.gl/maps/p5YALBY2QdEzswRo7",
+      "population": 103291,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "ton": "Tongan"
+      },
+      "currencies": {
+        "TOP": {
+          "name": "Tongan paʻanga",
+          "symbol": "T$"
+        }
+      },
+      "fullName": "Kingdom of Tonga",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2013310.702972339!2d-174.74747445!3d-18.8889635!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7193b644bb9fd01d%3A0xf36dcccac55ee2a9!2sTonga!5e1!3m2!1sen!2sus!4v1722555678209!5m2!1sen!2sus"
+    },
+    {
+      "name": "Kiribati",
+      "unMember": true,
+      "capital": "South Tarawa",
+      "region": "Oceania",
+      "area": 811,
+      "flag": "🇰🇮",
+      "maps": "https://goo.gl/maps/NBfYvrndW4skAimw9",
+      "population": 138445,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "gil": "Gilbertese"
+      },
+      "currencies": {
+        "AUD": {
+          "name": "Australian dollar",
+          "symbol": "$"
+        },
+        "KID": {
+          "name": "Kiribati dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Independent and Sovereign Republic of Kiribati",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16985383.934305236!2d-168.13476574999999!3d-3.82100775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x65647c91c2028703%3A0x84327d040152c307!2sKiribati!5e1!3m2!1sen!2sus!4v1722555687296!5m2!1sen!2sus"
+    },
+    {
+      "name": "Ghana",
+      "unMember": true,
+      "capital": "Accra",
+      "region": "Africa",
+      "area": 238533,
+      "flag": "🇬🇭",
+      "maps": "https://goo.gl/maps/Avy5RSmdsXFBaiXq8",
+      "population": 35697557,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "eng": "English"
+      },
+      "currencies": {
+        "GHS": {
+          "name": "Ghanaian cedi",
+          "symbol": "₵"
+        }
+      },
+      "fullName": "Republic of Ghana",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2107685.3610719997!2d-1.0304069499999997!3d7.904465449999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfd75acda8dad6c7%3A0x54d7f230d093d236!2sGhana!5e1!3m2!1sen!2sus!4v1722555698863!5m2!1sen!2sus"
+    },
+    {
+      "name": "Chad",
+      "unMember": true,
+      "capital": "N'Djamena",
+      "region": "Africa",
+      "area": 1284000,
+      "flag": "🇹🇩",
+      "maps": "https://goo.gl/maps/ziUdAZ8skuNfx5Hx7",
+      "population": 21560380,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "fra": "French"
+      },
+      "currencies": {
+        "XAF": {
+          "name": "Central African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of Chad",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4102061.5378676676!2d18.7350005!3d15.447668049999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10e73978bd677361%3A0x3b60835bcec0809c!2sChad!5e1!3m2!1sen!2sus!4v1722555706341!5m2!1sen!2sus"
+    },
+    {
+      "name": "Zimbabwe",
+      "unMember": true,
+      "capital": "Harare",
+      "region": "Africa",
+      "area": 390757,
+      "flag": "🇿🇼",
+      "maps": "https://goo.gl/maps/M26BqdwQctqxXS65A",
+      "population": 17273580,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "bwg": "Chibarwe",
+        "eng": "English",
+        "kck": "Kalanga",
+        "khi": "Khoisan",
+        "ndc": "Ndau",
+        "nde": "Northern Ndebele",
+        "nya": "Chewa",
+        "sna": "Shona",
+        "sot": "Sotho",
+        "toi": "Tonga",
+        "tsn": "Tswana",
+        "tso": "Tsonga",
+        "ven": "Venda",
+        "xho": "Xhosa",
+        "zib": "Zimbabwean Sign Language"
+      },
+      "currencies": {
+        "ZWL": {
+          "name": "Zimbabwean dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "Republic of Zimbabwe",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2011783.029499252!2d29.152802000000005!3d-19.015615249999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1931a4e706b17161%3A0xa1c0385fc5cbbfee!2sZimbabwe!5e1!3m2!1sen!2sus!4v1722555716955!5m2!1sen!2sus"
+    },
+    {
+      "name": "Mongolia",
+      "unMember": true,
+      "capital": "Ulan Bator",
+      "region": "Asia",
+      "area": 1564110,
+      "flag": "🇲🇳",
+      "maps": "https://goo.gl/maps/A1X7bMCKThBDNjzH6",
+      "population": 3556798,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "mon": "Mongolian"
+      },
+      "currencies": {
+        "MNT": {
+          "name": "Mongolian tögrög",
+          "symbol": "₮"
+        }
+      },
+      "fullName": "Mongolia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5819546.701321406!2d103.83299435!3d46.865094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3627050669aa6d4b%3A0xe0dd213937e6e096!2sMongolia!5e1!3m2!1sen!2sus!4v1722555725053!5m2!1sen!2sus"
+    },
+    {
+      "name": "Portugal",
+      "unMember": true,
+      "capital": "Lisbon",
+      "region": "Europe",
+      "area": 92090,
+      "flag": "🇵🇹",
+      "maps": "https://goo.gl/maps/BaTBSyc4GWMmbAKB8",
+      "population": 10395362,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "por": "Portuguese"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Portuguese Republic",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6886774.668242872!2d-18.82697955!3d35.99157515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xb32242dbf4226d5%3A0x2ab84b091c4ef041!2sPortugal!5e1!3m2!1sen!2sus!4v1722555740485!5m2!1sen!2sus"
+    },
+    {
+      "name": "Republic of the Congo",
+      "unMember": true,
+      "capital": "Brazzaville",
+      "region": "Africa",
+      "area": 342000,
+      "flag": "🇨🇬",
+      "maps": "https://goo.gl/maps/Phf5dDDKdfCtuBTb6",
+      "population": 6637786,
+      "continents": [
+        "Africa"
+      ],
+      "languages": {
+        "fra": "French",
+        "kon": "Kikongo",
+        "lin": "Lingala"
+      },
+      "currencies": {
+        "XAF": {
+          "name": "Central African CFA franc",
+          "symbol": "Fr"
+        }
+      },
+      "fullName": "Republic of the Congo",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4255493.743473229!2d14.884310549999999!3d-0.6943045000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a60a563dda31309%3A0x55017acf14fc6c8f!2sRepublic%20of%20the%20Congo!5e1!3m2!1sen!2sus!4v1722555827554!5m2!1sen!2sus"
+    },
+    {
+      "name": "Belgium",
+      "unMember": true,
+      "capital": "Brussels",
+      "region": "Europe",
+      "area": 30528,
+      "flag": "🇧🇪",
+      "maps": "https://goo.gl/maps/UQQzat85TCtPRXAL8",
+      "population": 11774642,
+      "continents": [
+        "Europe"
+      ],
+      "languages": {
+        "deu": "German",
+        "fra": "French",
+        "nld": "Dutch"
+      },
+      "currencies": {
+        "EUR": {
+          "name": "Euro",
+          "symbol": "€"
+        }
+      },
+      "fullName": "Kingdom of Belgium",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d676741.6983824862!2d4.466112!3d50.5010267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c17d64edf39797%3A0x47ebf2b439e60ff2!2sBelgium!5e1!3m2!1sen!2sus!4v1722555835510!5m2!1sen!2sus"
+    },
+    {
+      "name": "Israel",
+      "unMember": true,
+      "capital": "Jerusalem",
+      "region": "Asia",
+      "area": 20770,
+      "flag": "🇮🇱",
+      "maps": "https://goo.gl/maps/6UY1AH8XeafVwdC97",
+      "population": 9647689,
+      "continents": [
+        "Asia"
+      ],
+      "languages": {
+        "ara": "Arabic",
+        "heb": "Hebrew"
+      },
+      "currencies": {
+        "ILS": {
+          "name": "Israeli new shekel",
+          "symbol": "₪"
+        }
+      },
+      "fullName": "State of Israel",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1816152.3960825175!2d35.08179379999999!3d31.406252499999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1500492432a7c98b%3A0x6a6b422013352cba!2sIsrael!5e1!3m2!1sen!2sus!4v1722555843790!5m2!1sen!2sus"
+    },
+    {
+      "name": "New Zealand",
+      "unMember": true,
+      "capital": "Wellington",
+      "region": "Oceania",
+      "area": 270467,
+      "flag": "🇳🇿",
+      "maps": "https://goo.gl/maps/xXiDQo65dwdpw9iu8",
+      "population": 5287479,
+      "continents": [
+        "Oceania"
+      ],
+      "languages": {
+        "eng": "English",
+        "mri": "Māori",
+        "nzs": "New Zealand Sign Language"
+      },
+      "currencies": {
+        "NZD": {
+          "name": "New Zealand dollar",
+          "symbol": "$"
+        }
+      },
+      "fullName": "New Zealand",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6431115.542613349!2d175.00390869999998!3d-40.9248354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d2c200e17779687%3A0xb1d618e2756a4733!2sNew%20Zealand!5e1!3m2!1sen!2sus!4v1722555850650!5m2!1sen!2sus"
+    },
+    {
+      "name": "Nicaragua",
+      "unMember": true,
+      "capital": "Managua",
+      "region": "Americas",
+      "area": 130373,
+      "flag": "🇳🇮",
+      "maps": "https://goo.gl/maps/P77LaEVkKJKXneRC6",
+      "population": 7097329,
+      "continents": [
+        "North America"
+      ],
+      "languages": {
+        "spa": "Spanish"
+      },
+      "currencies": {
+        "NIO": {
+          "name": "Nicaraguan córdoba",
+          "symbol": "C$"
+        }
+      },
+      "fullName": "Republic of Nicaragua",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2074454.957706802!2d-85.01769999999999!3d12.868895899999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f10c200ceff22cd%3A0xc8faa7e53fac15b5!2sNicaragua!5e1!3m2!1sen!2sus!4v1722555858579!5m2!1sen!2sus"
+    }
+  ]

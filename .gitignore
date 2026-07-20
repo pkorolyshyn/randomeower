@@ -1,0 +1,18 @@
+node_modules/
+
+# Local environment files. Keep documented templates in the repository.
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Local assistant and deployment settings.
+.claude/
+.vercel/
+
+# Local credentials and generated reports.
+*.pem
+coverage/
+**/coverage/

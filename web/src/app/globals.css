@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-start: #ffa45a;
+  --brand-middle: #ff9657;
+  --brand-end: #ff8058;
+  --radius-pill: 40px;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --brand-color: linear-gradient(
+    to right,
+    var(--brand-start),
+    var(--brand-middle),
+    var(--brand-end)
+  );
+}
+
+body {
+  background: #f2f2f2;
+  font-size: 17px;
+}
+
+.navbar-item {
+  transition: color 0.3s;
+}
+
+.navbar-item:after {
+  background: none repeat scroll 0 0 transparent;
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 2px;
+  left: 0%;
+  position: absolute;
+  background: var(--brand-color);
+  transition:
+    width 0.3s ease 0s,
+    left 0.3s ease 0s;
+  width: 0;
+  border-radius: 40px;
+}
+
+.navbar-item:hover:after {
+  width: 77%;
+  left: 12%;
+}
+
+.navbar-item.active:after {
+  width: 77%;
+  left: 12%;
+}
+
+.logo-title {
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background: var(--brand-color);
+}
+
+.ant-select,
+.ant-picker,
+.ant-input-number,
+.ant-input-number:focus-within {
+  box-shadow: var(--shadow-card) !important;
+  border-radius: var(--radius-pill);
+}
+
+.ant-select-selector,
+.ant-input-number-input-wrap {
+  box-shadow: none !important;
+}
+
+.ant-color-picker-trigger {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: space-around !important;
+}
+
+@media (max-width: 1000px) {
+  body {
+    font-size: 14px;
+  }
+}

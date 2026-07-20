@@ -1,0 +1,26 @@
+{
+  "name": "@randomeower/playwright",
+  "version": "1.0.0",
+  "description": "End-to-end health checks for the Randomeower web application and API.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "status:build": "node generator-status/build-page.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@playwright/test": "^1.61.1",
+    "eslint": "^9.39.4",
+    "globals": "^16.5.0",
+    "prettier": "^3.9.4"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

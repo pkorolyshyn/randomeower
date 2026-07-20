@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f2f2f2" />
+    <meta
+      name="description"
+      content="Current status of the Randomeower generators."
+    />
+    <title>Generator status</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./index.js" defer></script>
+  </head>
+
+  <body>
+    <main class="page">
+      <a class="website-link" href="https://www.randomeower.com/">
+        randomeower.com
+      </a>
+
+      <section class="introduction" aria-labelledby="page-title">
+        <div>
+          <h1 id="page-title">Generator status</h1>
+          <p>Daily production checks for every generator.</p>
+        </div>
+        <p class="checked-at" id="checkedAt">Loading latest check&hellip;</p>
+      </section>
+
+      <dl class="summary" aria-label="Generator summary">
+        <div class="summary-item">
+          <dt>Overall</dt>
+          <dd id="overallStatus">Loading&hellip;</dd>
+        </div>
+        <div class="summary-item">
+          <dt>Available</dt>
+          <dd id="healthyCount">&mdash;</dd>
+        </div>
+        <div class="summary-item">
+          <dt>Median duration</dt>
+          <dd id="medianDuration">&mdash;</dd>
+        </div>
+        <div class="summary-item">
+          <dt>Last checked</dt>
+          <dd id="lastCheck">&mdash;</dd>
+        </div>
+      </dl>
+
+      <section class="status-panel" aria-labelledby="generator-list-title">
+        <div class="panel-heading">
+          <h2 id="generator-list-title">Generators</h2>
+          <span id="checkCount">&mdash;</span>
+        </div>
+
+        <div class="table-container">
+          <table>
+            <colgroup>
+              <col class="name-column" />
+              <col class="status-column" />
+              <col class="duration-column" />
+              <col class="link-column" />
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Generator</th>
+                <th scope="col">Status</th>
+                <th scope="col">Duration</th>
+                <th scope="col"><span class="visually-hidden">Link</span></th>
+              </tr>
+            </thead>
+            <tbody id="generatorRows">
+              <tr>
+                <td class="loading-message" colspan="4">
+                  Loading generator results&hellip;
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <p class="page-footer">
+        <a id="workflowLink" href="#" hidden>View workflow</a>
+      </p>
+
+      <noscript>JavaScript is required to display the latest results.</noscript>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "name": "@randomeower/web",
+  "version": "1.0.0",
+  "description": "Randomeower frontend — a Next.js app with 15 random generators for movies, TV shows, games, restaurants, websites, and more.",
+  "private": true,
+  "license": "MIT",
+  "author": "Pavlo Korolyshyn",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@ant-design/cssinjs": "^1.24.0",
+    "@ant-design/icons": "^5.6.1",
+    "@fortawesome/fontawesome-svg-core": "^6.5.1",
+    "@fortawesome/free-solid-svg-icons": "^6.5.1",
+    "@fortawesome/react-fontawesome": "^0.2.0",
+    "antd": "^5.29.3",
+    "clsx": "^2.0.0",
+    "dayjs": "^1.11.13",
+    "libphonenumber-js": "^1.10.51",
+    "next": "^16.2.10",
+    "next-cloudinary": "^6.6.2",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@vitest/coverage-v8": "^4.1.10",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.10",
+    "jsdom": "^29.1.1",
+    "postcss": "^8",
+    "prettier": "^3.9.4",
+    "tailwindcss": "^3.3.0",
+    "vitest": "^4.1.10"
+  }
+}

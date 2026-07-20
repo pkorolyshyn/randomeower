@@ -1,0 +1,17 @@
+node_modules/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Test and tool output
+coverage/
+.nyc_output/
+*.lcov
+.eslintcache
+
+# Logs and local deployment state
+*.log
+npm-debug.log*
+.vercel/

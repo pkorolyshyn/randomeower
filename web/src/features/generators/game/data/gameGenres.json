@@ -1,0 +1,94 @@
+[
+    {
+        "value": 31,
+        "label": "Adventure"
+    },
+    {
+        "value": 33,
+        "label": "Arcade"
+    },
+    {
+        "value": 35,
+        "label": "Card & Board Game"
+    },
+    {
+        "value": 4,
+        "label": "Fighting"
+    },
+    {
+        "value": 25,
+        "label": "Hack and slash/Beat 'em up"
+    },
+    {
+        "value": 32,
+        "label": "Indie"
+    },
+    {
+        "value": 36,
+        "label": "MOBA"
+    },
+    {
+        "value": 7,
+        "label": "Music"
+    },
+    {
+        "value": 30,
+        "label": "Pinball"
+    },
+    {
+        "value": 8,
+        "label": "Platform"
+    },
+    {
+        "value": 2,
+        "label": "Point-and-click"
+    },
+    {
+        "value": 9,
+        "label": "Puzzle"
+    },
+    {
+        "value": 26,
+        "label": "Quiz/Trivia"
+    },
+    {
+        "value": 10,
+        "label": "Racing"
+    },
+    {
+        "value": 11,
+        "label": "Real Time Strategy (RTS)"
+    },
+    {
+        "value": 12,
+        "label": "Role-playing (RPG)"
+    },
+    {
+        "value": 5,
+        "label": "Shooter"
+    },
+    {
+        "value": 13,
+        "label": "Simulator"
+    },
+    {
+        "value": 14,
+        "label": "Sport"
+    },
+    {
+        "value": 15,
+        "label": "Strategy"
+    },
+    {
+        "value": 24,
+        "label": "Tactical"
+    },
+    {
+        "value": 16,
+        "label": "Turn-based strategy (TBS)"
+    },
+    {
+        "value": 34,
+        "label": "Visual Novel"
+    }
+]

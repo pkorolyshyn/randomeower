@@ -1,0 +1,22 @@
+name: Issue
+description: Report a problem or share an idea.
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Bug
+        - Improvement
+        - Generator idea
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain the problem or idea. For bugs, include steps to reproduce and what you expected to happen.
+    validations:
+      required: true

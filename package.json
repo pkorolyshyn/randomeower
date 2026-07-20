@@ -1,0 +1,55 @@
+{
+  "name": "randomeower",
+  "version": "1.0.0",
+  "description": "A playful collection of random generators — movies, TV shows, games, restaurants, websites, colors, names, and more.",
+  "private": true,
+  "license": "MIT",
+  "author": "Pavlo Korolyshyn",
+  "homepage": "https://www.randomeower.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pkorolyshyn/randomeower.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pkorolyshyn/randomeower/issues"
+  },
+  "keywords": [
+    "random-generator",
+    "randomizer",
+    "nextjs",
+    "express",
+    "monorepo"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "web",
+    "api",
+    "playwright"
+  ],
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail --names api,web \"npm:api:dev\" \"npm:web:dev\"",
+    "build": "npm run web:build",
+    "lint": "npm run playwright:lint && npm run web:lint && npm run api:lint",
+    "test": "npm run web:test && npm run api:test",
+    "test:e2e": "npm run test -w playwright --",
+    "test:e2e:ui": "npm run test:ui -w playwright --",
+    "test:coverage": "npm run test:coverage -w web && npm run test:coverage -w api",
+    "web:dev": "npm run dev -w web",
+    "web:build": "npm run build -w web",
+    "web:start": "npm run start -w web",
+    "web:lint": "npm run lint -w web",
+    "web:test": "npm run test -w web",
+    "api:dev": "npm run dev -w api",
+    "api:start": "npm run start -w api",
+    "api:lint": "npm run lint -w api",
+    "api:test": "npm run test -w api",
+    "playwright:lint": "npm run lint -w playwright",
+    "playwright:format": "npm run format -w playwright",
+    "playwright:format:check": "npm run format:check -w playwright"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

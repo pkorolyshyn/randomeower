@@ -1,0 +1,87 @@
+name: Daily Playwright health checks
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 3 * * *"
+      timezone: America/New_York
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: generator-status-page
+  cancel-in-progress: false
+
+jobs:
+  playwright:
+    name: Check production and prepare status page
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium
+        working-directory: playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: Test production
+        working-directory: playwright
+        env:
+          GENERATOR_STATUS_REPORT: "true"
+          PLAYWRIGHT_BASE_URL: https://www.randomeower.com/
+        run: npm test
+
+      - name: Prepare status page
+        if: ${{ !cancelled() }}
+        working-directory: playwright
+        env:
+          PLAYWRIGHT_BASE_URL: https://www.randomeower.com/
+        run: npm run status:build
+
+      - name: Configure GitHub Pages
+        if: ${{ !cancelled() }}
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        if: ${{ !cancelled() }}
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: playwright/generator-status/dist
+
+      - name: Upload Playwright results
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-results
+          path: playwright/playwright-report/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  deploy:
+    name: Publish generator status page
+    if: ${{ always() && !cancelled() }}
+    needs: playwright
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
