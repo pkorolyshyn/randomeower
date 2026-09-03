@@ -39,12 +39,13 @@ export const generators = Object.freeze([
     resultMode: "new-page",
     results: [],
   },
-  {
-    id: "restaurant",
-    name: "Random Restaurant Generator",
-    path: "/random-restaurant",
-    results: [textResult("restaurant-result-title")],
-  },
+  // Temporarily disabled while Tripadvisor moves access to its new API.
+  // {
+  //   id: "restaurant",
+  //   name: "Random Restaurant Generator",
+  //   path: "/random-restaurant",
+  //   results: [textResult("restaurant-result-title")],
+  // },
   {
     id: "country",
     name: "Random Country Generator",

@@ -18,20 +18,21 @@ const featuredGeneratorContent = [
     imageFirst: false,
     imageClassName: "max-w-[92%] max-h-[92%]",
   },
-  {
-    id: "restaurant",
-    title: "Random Restaurant Generator",
-    description:
-      "Find a nearby restaurant idea when you want somewhere different to eat.",
-    highlights: [
-      "Nearby restaurant ideas",
-      "~1,400,000 restaurants",
-      "Good for quick plans",
-    ],
-    cta: "Find a Restaurant",
-    imageFirst: true,
-    imageClassName: "max-w-[94%] max-h-[94%]",
-  },
+  // Temporarily hidden while Tripadvisor moves access to its new API.
+  // {
+  //   id: "restaurant",
+  //   title: "Random Restaurant Generator",
+  //   description:
+  //     "Find a nearby restaurant idea when you want somewhere different to eat.",
+  //   highlights: [
+  //     "Nearby restaurant ideas",
+  //     "~1,400,000 restaurants",
+  //     "Good for quick plans",
+  //   ],
+  //   cta: "Find a Restaurant",
+  //   imageFirst: true,
+  //   imageClassName: "max-w-[94%] max-h-[94%]",
+  // },
   {
     id: "tv-show",
     title: "Random TV Show Generator",

@@ -6,7 +6,7 @@ const createGenerator = (generator) =>
     ...generator,
   });
 
-export const generators = Object.freeze([
+const allGenerators = Object.freeze([
   createGenerator({
     id: "movie",
     name: "Random Movie",
@@ -82,9 +82,11 @@ export const generators = Object.freeze([
     imageAlt: "Cat eating at a restaurant",
     applicationCategory: "FoodEstablishmentReservationApplication",
     contentUpdated: "2026-07-08",
+    // Temporarily hidden while Tripadvisor moves access to its new API.
+    enabled: false,
     catalogOrder: 3,
-    recommendedOrder: 3,
-    navigationOrder: 4,
+    // recommendedOrder: 3,
+    // navigationOrder: 4,
   }),
   createGenerator({
     id: "country",
@@ -99,7 +101,8 @@ export const generators = Object.freeze([
     applicationCategory: "EducationalApplication",
     contentUpdated: "2026-07-08",
     catalogOrder: 4,
-    recommendedOrder: 4,
+    recommendedOrder: 3,
+    navigationOrder: 4,
   }),
   createGenerator({
     id: "things-to-draw",
@@ -128,6 +131,7 @@ export const generators = Object.freeze([
     applicationCategory: "DesignApplication",
     contentUpdated: "2026-07-08",
     catalogOrder: 12,
+    recommendedOrder: 4,
   }),
   createGenerator({
     id: "password",
@@ -222,27 +226,31 @@ export const generators = Object.freeze([
   }),
 ]);
 
-const generatorsById = new Map(
-  generators.map((generator) => [generator.id, generator]),
+export const generators = Object.freeze(
+  allGenerators.filter(({ enabled = true }) => enabled),
 );
 
-const generatorPaths = new Set(generators.map(({ path }) => path));
+const generatorsById = new Map(
+  allGenerators.map((generator) => [generator.id, generator]),
+);
+
+const generatorPaths = new Set(allGenerators.map(({ path }) => path));
 const orderProperties = ["catalogOrder", "recommendedOrder", "navigationOrder"];
 
-if (generatorsById.size !== generators.length) {
+if (generatorsById.size !== allGenerators.length) {
   throw new Error("Generator IDs must be unique");
 }
 
-if (generatorPaths.size !== generators.length) {
+if (generatorPaths.size !== allGenerators.length) {
   throw new Error("Generator paths must be unique");
 }
 
-if (generators.some(({ catalogOrder }) => !Number.isInteger(catalogOrder))) {
+if (allGenerators.some(({ catalogOrder }) => !Number.isInteger(catalogOrder))) {
   throw new Error("Every generator must define its catalog order");
 }
 
 if (
-  generators.some(
+  allGenerators.some(
     ({ contentUpdated }) =>
       !/^\d{4}-\d{2}-\d{2}$/.test(contentUpdated) ||
       Number.isNaN(Date.parse(`${contentUpdated}T00:00:00.000Z`)),
@@ -252,7 +260,7 @@ if (
 }
 
 for (const orderProperty of orderProperties) {
-  const orderedGenerators = generators.filter((generator) =>
+  const orderedGenerators = allGenerators.filter((generator) =>
     Number.isInteger(generator[orderProperty]),
   );
   const positions = new Set(
@@ -264,7 +272,7 @@ for (const orderProperty of orderProperties) {
   }
 }
 
-for (const generator of generators) {
+for (const generator of allGenerators) {
   if (Number.isInteger(generator.recommendedOrder) && !generator.thumbnail) {
     throw new Error(
       `Recommended generator ${generator.id} must provide a card image`,
@@ -291,7 +299,7 @@ export const generatorGroups = Object.freeze([
 
 const generatorGroupIds = new Set(generatorGroups.map(({ id }) => id));
 
-for (const generator of generators) {
+for (const generator of allGenerators) {
   if (!generatorGroupIds.has(generator.category)) {
     throw new Error(`Unknown category for generator ${generator.id}`);
   }

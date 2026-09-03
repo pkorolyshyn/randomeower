@@ -1,4 +1,5 @@
 import RestaurantGenerator from "@/features/generators/restaurant/RestaurantGenerator";
+import { notFound } from "next/navigation";
 import RestaurantSeo, {
   restaurantFaqItems,
 } from "@/features/generators/restaurant/RestaurantSeo";
@@ -11,6 +12,11 @@ const generator = getGenerator("restaurant");
 export const metadata = createGeneratorMetadata(generator);
 
 export default function Page() {
+  // Temporarily unavailable while Tripadvisor moves access to its new API.
+  if (!generator.enabled) {
+    notFound();
+  }
+
   return (
     <GeneratorPage
       generator={generator}
